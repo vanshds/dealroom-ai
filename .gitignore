@@ -1,0 +1,56 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Docker
+docker-compose.override.yml
+
+# Raw SEC ingestion cache (dev-only, see data/raw-sec/README.md)
+data/raw-sec/*
+!data/raw-sec/README.md
+data/dev-raw-sec-samples/
+
+# Saved news reasons
+.cache/
+
+# Deployment secrets and local state
+.env.production
+backend/.jwt_secret
+pgdata/
+data/raw-sec/
+
+# Scratch output from past runs
+*.log
+/*.txt
+backend/*.txt
+backend/*.json
+!backend/requirements*.txt

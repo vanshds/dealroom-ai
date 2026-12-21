@@ -1,0 +1,114 @@
+.management-call-page .back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.management-call-page h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.management-call-page .page-description {
+  margin: 0 0 0.85rem;
+  color: var(--color-ink-muted);
+  max-width: 700px;
+}
+
+.primary-button {
+  background: var(--color-accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: var(--color-danger);
+  font-size: 0.82rem;
+  margin-top: 0.5rem;
+}
+
+.mgmt-question {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.mgmt-question:last-child {
+  border-bottom: none;
+}
+
+.mgmt-question-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.mgmt-question-text {
+  margin: 0;
+  font-weight: 600;
+}
+
+.priority-badge {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.priority-high {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.priority-medium {
+  background: #fff6e0;
+  color: #8a6100;
+}
+
+.priority-low {
+  background: var(--color-surface-muted);
+  color: var(--color-ink-muted);
+}
+
+.mgmt-rationale {
+  color: var(--color-ink-muted);
+  font-size: 0.85rem;
+  margin: 0.35rem 0 0.5rem;
+}
+
+.mgmt-mark-row {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.mgmt-mark-row button {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: 999px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.72rem;
+  cursor: pointer;
+  text-transform: capitalize;
+  color: var(--color-ink-muted);
+}
+
+.mark-active {
+  background: var(--color-accent) !important;
+  color: white !important;
+  border-color: var(--color-accent) !important;
+}

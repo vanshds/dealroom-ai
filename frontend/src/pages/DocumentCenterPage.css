@@ -1,0 +1,98 @@
+.document-center-page .back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.document-center-page h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.document-center-page .page-description {
+  margin: 0 0 1.25rem;
+  color: var(--color-ink-muted);
+}
+
+.upload-form {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.upload-form input[type='text'] {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.upload-form select {
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.primary-button {
+  background: var(--color-accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: var(--color-danger);
+  margin-top: 0.6rem;
+  font-size: 0.82rem;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: var(--color-accent);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0;
+}
+
+.doc-status {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.doc-status-uploaded {
+  background: var(--color-surface-muted);
+  color: var(--color-ink-muted);
+}
+
+.doc-status-processing {
+  background: #fff6e0;
+  color: #8a6100;
+}
+
+.doc-status-processed {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.doc-status-failed {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}

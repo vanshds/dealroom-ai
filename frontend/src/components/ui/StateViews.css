@@ -1,0 +1,93 @@
+.state-view {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--color-ink-muted);
+}
+
+.state-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.state-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: state-spin 0.7s linear infinite;
+}
+
+@keyframes state-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.state-title {
+  margin: 0 0 0.3rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.state-error .state-title {
+  color: var(--color-danger);
+}
+
+.state-description {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.value-unavailable {
+  color: var(--color-ink-faint);
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+.value-insufficient-evidence {
+  color: var(--color-ink-faint);
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+.grounding-badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.grounding-grounded {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.grounding-partially_grounded {
+  background: #fff6e0;
+  color: #8a6100;
+}
+
+.grounding-insufficient_evidence {
+  background: var(--color-surface-muted);
+  color: var(--color-ink-muted);
+}
+
+.grounding-provider_error {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.success-toast {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}

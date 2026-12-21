@@ -1,0 +1,61 @@
+.chart-unavailable {
+  font-size: 0.8rem;
+  color: var(--color-ink-faint);
+  font-style: italic;
+}
+
+.chart-line-trend,
+.chart-bar-series {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.chart-axis {
+  stroke: var(--color-border);
+  stroke-width: 1;
+}
+
+.chart-line {
+  stroke: var(--color-accent);
+  stroke-width: 2;
+}
+
+.chart-point {
+  fill: var(--color-accent);
+}
+
+.chart-tick-label {
+  font-size: 9px;
+  fill: var(--color-ink-muted);
+}
+
+.chart-bar {
+  fill: var(--color-accent);
+}
+
+.chart-bar-secondary {
+  fill: var(--color-accent-muted);
+  stroke: var(--color-accent);
+  stroke-width: 1;
+}
+
+.chart-heatmap {
+  border-collapse: collapse;
+  font-size: 0.78rem;
+  width: 100%;
+}
+
+.chart-heatmap th,
+.chart-heatmap td {
+  border: 1px solid var(--color-border);
+  padding: 0.4rem 0.5rem;
+  text-align: center;
+}
+
+.chart-heatmap th {
+  background: var(--color-surface-muted);
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  font-size: 0.72rem;
+}

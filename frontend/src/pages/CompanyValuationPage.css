@@ -1,0 +1,124 @@
+.valuation-page .back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.valuation-page .page-header h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.valuation-page .page-description {
+  margin: 0 0 1.25rem;
+  color: var(--color-ink-muted);
+}
+
+.dcf-form {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.dcf-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.dcf-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+.dcf-form-grid input {
+  padding: 0.45rem 0.55rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+
+.primary-button {
+  background: var(--color-accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.55rem 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: var(--color-danger);
+  margin-top: 0.6rem;
+  font-size: 0.82rem;
+}
+
+.dcf-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+}
+
+.dcf-summary div {
+  background: var(--color-surface-muted);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+
+.dcf-summary dt {
+  font-size: 0.72rem;
+  color: var(--color-ink-muted);
+}
+
+.dcf-summary dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.projection-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.projection-table th,
+.projection-table td {
+  padding: 0.4rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.workbench-note {
+  font-size: 0.8rem;
+  color: var(--color-ink-muted);
+  margin: 0 0 0.75rem;
+}
+
+.market-snapshot-provenance {
+  margin: 0.75rem 0 0;
+  font-size: 0.75rem;
+  color: var(--color-ink-faint);
+}
+
+.chart-caption {
+  margin: 0.4rem 0 0;
+  font-size: 0.75rem;
+  color: var(--color-ink-faint);
+}

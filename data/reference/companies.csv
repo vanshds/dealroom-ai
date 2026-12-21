@@ -1,0 +1,500 @@
+source,source_company_id,legal_name,ticker,exchange,country,sector,industry,website,currency,is_public
+sp500-sec-cik,1800,ABBOTT LABORATORIES,ABT,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,2488,ADVANCED MICRO DEVICES INC,AMD,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,2969,"Air Products & Chemicals, Inc.",APD,NYSE,US,Materials,Industrial Gases,,USD,True
+sp500-sec-cik,4127,"SKYWORKS SOLUTIONS, INC.",SWKS,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,4281,Howmet Aerospace Inc.,HWM,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,4904,AMERICAN ELECTRIC POWER CO INC,AEP,NASDAQ,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,4962,AMERICAN EXPRESS CO,AXP,NYSE,US,Financials,Consumer Finance,,USD,True
+sp500-sec-cik,4977,AFLAC INC,AFL,NYSE,US,Financials,Life & Health Insurance,,USD,True
+sp500-sec-cik,5272,"AMERICAN INTERNATIONAL GROUP, INC.",AIG,NYSE,US,Financials,Multi-line Insurance,,USD,True
+sp500-sec-cik,6281,ANALOG DEVICES INC,ADI,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,6951,APPLIED MATERIALS INC /DE,AMAT,NASDAQ,US,Information Technology,Semiconductor Materials & Equipment,,USD,True
+sp500-sec-cik,7084,Archer-Daniels-Midland Co,ADM,NYSE,US,Consumer Staples,Agricultural Products & Services,,USD,True
+sp500-sec-cik,8670,AUTOMATIC DATA PROCESSING INC,ADP,NASDAQ,US,Industrials,Human Resource & Employment Services,,USD,True
+sp500-sec-cik,8818,Avery Dennison Corp,AVY,NYSE,US,Materials,Paper & Plastic Packaging Products & Materials,,USD,True
+sp500-sec-cik,9389,BALL Corp,BALL,NYSE,US,Materials,"Metal, Glass & Plastic Containers",,USD,True
+sp500-sec-cik,10456,BAXTER INTERNATIONAL INC,BAX,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,10795,BECTON DICKINSON & CO,BDX,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,11544,BERKLEY W R CORP,WRB,NYSE,US,Financials,Property & Casualty Insurance,,USD,True
+sp500-sec-cik,12927,BOEING CO,BA,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,14272,BRISTOL MYERS SQUIBB CO,BMY,NYSE,US,Health Care,Pharmaceuticals,,USD,True
+sp500-sec-cik,14693,BROWN FORMAN CORP,BF-B,NYSE,US,Consumer Staples,Distillers & Vintners,,USD,True
+sp500-sec-cik,16918,"CONSTELLATION BRANDS, INC.",STZ,NYSE,US,Consumer Staples,Distillers & Vintners,,USD,True
+sp500-sec-cik,18230,CATERPILLAR INC,CAT,NYSE,US,Industrials,Construction Machinery & Heavy Transportation Equipment,,USD,True
+sp500-sec-cik,19617,JPMORGAN CHASE & CO,JPM,NYSE,US,Financials,Diversified Banks,,USD,True
+sp500-sec-cik,20286,CINCINNATI FINANCIAL CORP,CINF,NASDAQ,US,Financials,Property & Casualty Insurance,,USD,True
+sp500-sec-cik,21076,CLOROX CO /DE/,CLX,NYSE,US,Consumer Staples,Household Products,,USD,True
+sp500-sec-cik,21344,COCA COLA CO,KO,NYSE,US,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,,USD,True
+sp500-sec-cik,21665,COLGATE PALMOLIVE CO,CL,NYSE,US,Consumer Staples,Household Products,,USD,True
+sp500-sec-cik,24741,CORNING INC /NY,GLW,NYSE,US,Information Technology,Electronic Components,,USD,True
+sp500-sec-cik,26172,CUMMINS INC,CMI,NYSE,US,Industrials,Construction Machinery & Heavy Transportation Equipment,,USD,True
+sp500-sec-cik,27419,TARGET CORP,TGT,NYSE,US,Consumer Staples,Consumer Staples Merchandise Retail,,USD,True
+sp500-sec-cik,27904,"DELTA AIR LINES, INC.",DAL,NYSE,US,Industrials,Passenger Airlines,,USD,True
+sp500-sec-cik,29534,DOLLAR GENERAL CORP,DG,NYSE,US,Consumer Staples,Consumer Staples Merchandise Retail,,USD,True
+sp500-sec-cik,29905,DOVER Corp,DOV,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,29989,OMNICOM GROUP INC.,OMC,NYSE,US,Communication Services,Advertising,,USD,True
+sp500-sec-cik,31462,ECOLAB INC.,ECL,NYSE,US,Materials,Specialty Chemicals,,USD,True
+sp500-sec-cik,31791,"REVVITY, INC.",RVTY,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,32604,EMERSON ELECTRIC CO,EMR,NYSE,US,Industrials,Electrical Components & Equipment,,USD,True
+sp500-sec-cik,33185,EQUIFAX INC,EFX,NYSE,US,Industrials,Research & Consulting Services,,USD,True
+sp500-sec-cik,33213,EQT Corp,EQT,NYSE,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,34903,FEDERAL REALTY INVESTMENT TRUST,FRT,NYSE,US,Real Estate,Retail REITs,,USD,True
+sp500-sec-cik,35527,FIFTH THIRD BANCORP,FITB,NYSE,US,Financials,Regional Banks,,USD,True
+sp500-sec-cik,36104,US BANCORP DE,USB,NYSE,US,Financials,Diversified Banks,,USD,True
+sp500-sec-cik,36270,M&T BANK CORP,MTB,NYSE,US,Financials,Regional Banks,,USD,True
+sp500-sec-cik,37996,FORD MOTOR CO,F,NYSE,US,Consumer Discretionary,Automobile Manufacturers,,USD,True
+sp500-sec-cik,38777,FRANKLIN TEMPLETON INC,BEN,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,40533,GENERAL DYNAMICS CORP,GD,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,40545,GENERAL ELECTRIC CO,GE,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,40704,GENERAL MILLS INC,GIS,NYSE,US,Consumer Staples,Packaged Foods & Meats,,USD,True
+sp500-sec-cik,40987,GENUINE PARTS CO,GPC,NYSE,US,Consumer Discretionary,Distributors,,USD,True
+sp500-sec-cik,45012,HALLIBURTON CO,HAL,NYSE,US,Energy,Oil & Gas Equipment & Services,,USD,True
+sp500-sec-cik,46080,"HASBRO, INC.",HAS,NASDAQ,US,Consumer Discretionary,Leisure Products,,USD,True
+sp500-sec-cik,47111,HERSHEY CO,HSY,NYSE,US,Consumer Staples,Packaged Foods & Meats,,USD,True
+sp500-sec-cik,47217,HP INC,HPQ,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,48465,HORMEL FOODS CORP /DE/,HRL,NYSE,US,Consumer Staples,Packaged Foods & Meats,,USD,True
+sp500-sec-cik,48898,HUBBELL INC,HUBB,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,49071,HUMANA INC,HUM,NYSE,US,Health Care,Managed Health Care,,USD,True
+sp500-sec-cik,49196,HUNTINGTON BANCSHARES INC /MD/,HBAN,NASDAQ,US,Financials,Regional Banks,,USD,True
+sp500-sec-cik,49826,ILLINOIS TOOL WORKS INC,ITW,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,50863,INTEL CORP,INTC,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,51143,INTERNATIONAL BUSINESS MACHINES CORP,IBM,NYSE,US,Information Technology,IT Consulting & Other Services,,USD,True
+sp500-sec-cik,51253,INTERNATIONAL FLAVORS & FRAGRANCES INC,IFF,NYSE,US,Materials,Specialty Chemicals,,USD,True
+sp500-sec-cik,51434,INTERNATIONAL PAPER CO /NEW/,IP,NYSE,US,Materials,Paper & Plastic Packaging Products & Materials,,USD,True
+sp500-sec-cik,52988,JACOBS SOLUTIONS INC.,J,NYSE,US,Industrials,Construction & Engineering,,USD,True
+sp500-sec-cik,55785,KIMBERLY CLARK CORP,KMB,NASDAQ,US,Consumer Staples,Household Products,,USD,True
+sp500-sec-cik,56873,KROGER CO,KR,NYSE,US,Consumer Staples,Food Retail,,USD,True
+sp500-sec-cik,59478,ELI LILLY & Co,LLY,NYSE,US,Health Care,Pharmaceuticals,,USD,True
+sp500-sec-cik,60086,LOEWS CORP,L,NYSE,US,Financials,Multi-line Insurance,,USD,True
+sp500-sec-cik,60667,LOWES COMPANIES INC,LOW,NYSE,US,Consumer Discretionary,Home Improvement Retail,,USD,True
+sp500-sec-cik,62709,"MARSH & MCLENNAN COMPANIES, INC.",MRSH,NYSE,US,Financials,Insurance Brokers,,USD,True
+sp500-sec-cik,62996,MASCO CORP /DE/,MAS,NYSE,US,Industrials,Building Products,,USD,True
+sp500-sec-cik,63754,MCCORMICK & CO INC,MKC,NYSE,US,Consumer Staples,Packaged Foods & Meats,,USD,True
+sp500-sec-cik,63908,MCDONALDS CORP,MCD,NYSE,US,Consumer Discretionary,Restaurants,,USD,True
+sp500-sec-cik,64040,S&P Global Inc.,SPGI,NYSE,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,64803,CVS HEALTH Corp,CVS,NYSE,US,Health Care,Health Care Services,,USD,True
+sp500-sec-cik,65984,ENTERGY CORP /DE/,ETR,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,66740,3M CO,MMM,NYSE,US,Industrials,Industrial Conglomerates,,USD,True
+sp500-sec-cik,68505,"Motorola Solutions, Inc.",MSI,NYSE,US,Information Technology,Communications Equipment,,USD,True
+sp500-sec-cik,70858,BANK OF AMERICA CORP /DE/,BAC,NYSE,US,Financials,Diversified Banks,,USD,True
+sp500-sec-cik,72331,NORDSON CORP,NDSN,NASDAQ,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,72741,EVERSOURCE ENERGY,ES,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,72903,XCEL ENERGY INC,XEL,NASDAQ,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,72971,WELLS FARGO & COMPANY/MN,WFC,NYSE,US,Financials,Diversified Banks,,USD,True
+sp500-sec-cik,73124,NORTHERN TRUST CORP,NTRS,NASDAQ,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,73309,NUCOR CORP,NUE,NYSE,US,Materials,Steel,,USD,True
+sp500-sec-cik,74208,"UDR, Inc.",UDR,NYSE,US,Real Estate,Multi-Family Residential REITs,,USD,True
+sp500-sec-cik,75362,PACCAR INC,PCAR,NASDAQ,US,Industrials,Construction Machinery & Heavy Transportation Equipment,,USD,True
+sp500-sec-cik,75677,PACKAGING CORP OF AMERICA,PKG,NYSE,US,Materials,Paper & Plastic Packaging Products & Materials,,USD,True
+sp500-sec-cik,76334,Parker-Hannifin Corp,PH,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,77360,PENTAIR plc,PNR,NYSE,GB,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,77476,PEPSICO INC,PEP,NASDAQ,US,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,,USD,True
+sp500-sec-cik,78003,PFIZER INC,PFE,NYSE,US,Health Care,Pharmaceuticals,,USD,True
+sp500-sec-cik,79282,"BROWN & BROWN, INC.",BRO,NYSE,US,Financials,Insurance Brokers,,USD,True
+sp500-sec-cik,79879,PPG INDUSTRIES INC,PPG,NYSE,US,Materials,Specialty Chemicals,,USD,True
+sp500-sec-cik,80424,PROCTER & GAMBLE Co,PG,NYSE,US,Consumer Staples,Personal Care Products,,USD,True
+sp500-sec-cik,80661,PROGRESSIVE CORP/OH/,PGR,NYSE,US,Financials,Property & Casualty Insurance,,USD,True
+sp500-sec-cik,84839,ROLLINS INC,ROL,NYSE,US,Industrials,Environmental & Facilities Services,,USD,True
+sp500-sec-cik,86312,"TRAVELERS COMPANIES, INC.",TRV,NYSE,US,Financials,Property & Casualty Insurance,,USD,True
+sp500-sec-cik,87347,SLB LIMITED/NV,SLB,NYSE,US,Energy,Oil & Gas Equipment & Services,,USD,True
+sp500-sec-cik,89800,SHERWIN WILLIAMS CO,SHW,NYSE,US,Materials,Specialty Chemicals,,USD,True
+sp500-sec-cik,91142,SMITH A O CORP,AOS,NYSE,US,Industrials,Building Products,,USD,True
+sp500-sec-cik,91419,J M SMUCKER Co,SJM,NYSE,US,Consumer Staples,Packaged Foods & Meats,,USD,True
+sp500-sec-cik,91440,Snap-on Inc,SNA,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,91576,KEYCORP /NEW/,KEY,NYSE,US,Financials,Regional Banks,,USD,True
+sp500-sec-cik,92122,SOUTHERN CO,SO,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,92230,TRUIST FINANCIAL CORP,TFC,NYSE,US,Financials,Diversified Banks,,USD,True
+sp500-sec-cik,92380,SOUTHWEST AIRLINES CO,LUV,NYSE,US,Industrials,Passenger Airlines,,USD,True
+sp500-sec-cik,93410,CHEVRON CORP,CVX,NYSE,US,Energy,Integrated Oil & Gas,,USD,True
+sp500-sec-cik,93556,"STANLEY BLACK & DECKER, INC.",SWK,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,93751,STATE STREET CORP,STT,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,96021,SYSCO CORP,SYY,NYSE,US,Consumer Staples,Food Distributors,,USD,True
+sp500-sec-cik,97210,"TERADYNE, INC",TER,NASDAQ,US,Information Technology,Semiconductor Materials & Equipment,,USD,True
+sp500-sec-cik,97476,TEXAS INSTRUMENTS INC,TXN,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,97745,THERMO FISHER SCIENTIFIC INC.,TMO,NYSE,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,100493,"TYSON FOODS, INC.",TSN,NYSE,US,Consumer Staples,Packaged Foods & Meats,,USD,True
+sp500-sec-cik,100517,"United Airlines Holdings, Inc.",UAL,NASDAQ,US,Industrials,Passenger Airlines,,USD,True
+sp500-sec-cik,100885,UNION PACIFIC CORP,UNP,NYSE,US,Industrials,Rail Transportation,,USD,True
+sp500-sec-cik,101829,RTX Corp,RTX,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,104169,Walmart Inc.,WMT,NASDAQ,US,Consumer Staples,Consumer Staples Merchandise Retail,,USD,True
+sp500-sec-cik,105634,"EMCOR Group, Inc.",EME,NYSE,US,Industrials,Construction & Engineering,,USD,True
+sp500-sec-cik,105770,WEST PHARMACEUTICAL SERVICES INC,WST,NYSE,US,Health Care,Health Care Supplies,,USD,True
+sp500-sec-cik,106040,WESTERN DIGITAL CORP,WDC,NASDAQ,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,106535,WEYERHAEUSER CO,WY,NYSE,US,Real Estate,Timber REITs,,USD,True
+sp500-sec-cik,107263,"WILLIAMS COMPANIES, INC.",WMB,NYSE,US,Energy,Oil & Gas Storage & Transportation,,USD,True
+sp500-sec-cik,109198,TJX COMPANIES INC /DE/,TJX,NYSE,US,Consumer Discretionary,Apparel Retail,,USD,True
+sp500-sec-cik,200406,JOHNSON & JOHNSON,JNJ,NYSE,US,Health Care,Pharmaceuticals,,USD,True
+sp500-sec-cik,202058,"L3HARRIS TECHNOLOGIES, INC. /DE/",LHX,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,217346,TEXTRON INC,TXT,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,277135,"W.W. GRAINGER, INC.",GWW,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,277948,CSX CORP,CSX,NASDAQ,US,Industrials,Rail Transportation,,USD,True
+sp500-sec-cik,310158,"Merck & Co., Inc.",MRK,NYSE,US,Health Care,Pharmaceuticals,,USD,True
+sp500-sec-cik,310764,STRYKER CORP,SYK,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,313616,DANAHER CORP /DE/,DHR,NYSE,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,313927,CHURCH & DWIGHT CO INC /DE/,CHD,NYSE,US,Consumer Staples,Household Products,,USD,True
+sp500-sec-cik,315189,DEERE & CO,DE,NYSE,US,Industrials,Agricultural & Farm Machinery,,USD,True
+sp500-sec-cik,315293,Aon plc,AON,NYSE,GB,Financials,Insurance Brokers,,USD,True
+sp500-sec-cik,316709,SCHWAB CHARLES CORP,SCHW,NYSE,US,Financials,Investment Banking & Brokerage,,USD,True
+sp500-sec-cik,318154,AMGEN INC,AMGN,NASDAQ,US,Health Care,Biotechnology,,USD,True
+sp500-sec-cik,319201,KLA CORP,KLAC,NASDAQ,US,Information Technology,Semiconductor Materials & Equipment,,USD,True
+sp500-sec-cik,320187,"NIKE, Inc.",NKE,NYSE,US,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,USD,True
+sp500-sec-cik,320193,Apple Inc.,AAPL,NASDAQ,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,320335,GLOBE LIFE INC.,GL,NYSE,US,Financials,Life & Health Insurance,,USD,True
+sp500-sec-cik,352541,ALLIANT ENERGY CORP,LNT,NASDAQ,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,352915,UNIVERSAL HEALTH SERVICES INC,UHS,NYSE,US,Health Care,Health Care Facilities,,USD,True
+sp500-sec-cik,354190,Arthur J. Gallagher & Co.,AJG,NYSE,US,Financials,Insurance Brokers,,USD,True
+sp500-sec-cik,354950,"HOME DEPOT, INC.",HD,NYSE,US,Consumer Discretionary,Home Improvement Retail,,USD,True
+sp500-sec-cik,702165,NORFOLK SOUTHERN CORP,NSC,NYSE,US,Industrials,Rail Transportation,,USD,True
+sp500-sec-cik,707549,LAM RESEARCH CORP,LRCX,NASDAQ,US,Information Technology,Semiconductor Materials & Equipment,,USD,True
+sp500-sec-cik,711404,"COOPER COMPANIES, INC.",COO,NASDAQ,US,Health Care,Health Care Supplies,,USD,True
+sp500-sec-cik,713676,"PNC FINANCIAL SERVICES GROUP, INC.",PNC,NYSE,US,Financials,Diversified Banks,,USD,True
+sp500-sec-cik,715957,"DOMINION ENERGY, INC",D,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,719955,WILLIAMS SONOMA INC,WSM,NYSE,US,Consumer Discretionary,Homefurnishing Retail,,USD,True
+sp500-sec-cik,720005,RAYMOND JAMES FINANCIAL INC,RJF,NYSE,US,Financials,Investment Banking & Brokerage,,USD,True
+sp500-sec-cik,721371,CARDINAL HEALTH INC,CAH,NYSE,US,Health Care,Health Care Distributors,,USD,True
+sp500-sec-cik,723125,MICRON TECHNOLOGY INC,MU,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,723254,CINTAS CORP,CTAS,NASDAQ,US,Industrials,Diversified Support Services,,USD,True
+sp500-sec-cik,723531,PAYCHEX INC,PAYX,NASDAQ,US,Industrials,Human Resource & Employment Services,,USD,True
+sp500-sec-cik,726728,REALTY INCOME CORP,O,NYSE,US,Real Estate,Retail REITs,,USD,True
+sp500-sec-cik,726958,CASEYS GENERAL STORES INC,CASY,NASDAQ,US,Consumer Staples,Food Retail,,USD,True
+sp500-sec-cik,728535,HUNT J B TRANSPORT SERVICES INC,JBHT,NASDAQ,US,Industrials,Cargo Ground Transportation,,USD,True
+sp500-sec-cik,731766,UNITEDHEALTH GROUP INC,UNH,NYSE,US,Health Care,Managed Health Care,,USD,True
+sp500-sec-cik,731802,ATMOS ENERGY CORP,ATO,NYSE,US,Utilities,Gas Utilities,,USD,True
+sp500-sec-cik,732712,VERIZON COMMUNICATIONS INC,VZ,NYSE,US,Communication Services,Integrated Telecommunication Services,,USD,True
+sp500-sec-cik,732717,AT&T INC.,T,NYSE,US,Communication Services,Integrated Telecommunication Services,,USD,True
+sp500-sec-cik,740260,"Ventas, Inc.",VTR,NYSE,US,Real Estate,Health Care REITs,,USD,True
+sp500-sec-cik,745732,"ROSS STORES, INC.",ROST,NASDAQ,US,Consumer Discretionary,Apparel Retail,,USD,True
+sp500-sec-cik,746515,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,EXPD,NYSE,US,Industrials,Air Freight & Logistics,,USD,True
+sp500-sec-cik,749251,GARTNER INC,IT,NYSE,US,Information Technology,IT Consulting & Other Services,,USD,True
+sp500-sec-cik,753308,NEXTERA ENERGY INC,NEE,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,759944,CITIZENS FINANCIAL GROUP INC/RI,CFG,NYSE,US,Financials,Regional Banks,,USD,True
+sp500-sec-cik,764180,"ALTRIA GROUP, INC.",MO,NYSE,US,Consumer Staples,Tobacco,,USD,True
+sp500-sec-cik,764478,BEST BUY CO INC,BBY,NYSE,US,Consumer Discretionary,Computer & Electronics Retail,,USD,True
+sp500-sec-cik,764622,PINNACLE WEST CAPITAL CORP,PNW,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,765880,"HEALTHPEAK PROPERTIES, INC.",DOC,NYSE,US,Real Estate,Health Care REITs,,USD,True
+sp500-sec-cik,766704,WELLTOWER INC.,WELL,NYSE,US,Real Estate,Health Care REITs,,USD,True
+sp500-sec-cik,769397,"Autodesk, Inc.",ADSK,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,773840,HONEYWELL INTERNATIONAL INC,HON,NASDAQ,US,Industrials,Industrial Conglomerates,,USD,True
+sp500-sec-cik,779152,JACK HENRY & ASSOCIATES INC,JKHY,NASDAQ,US,Financials,Transaction & Payment Processing Services,,USD,True
+sp500-sec-cik,783325,"WEC ENERGY GROUP, INC.",WEC,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,788784,PUBLIC SERVICE ENTERPRISE GROUP INC,PEG,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,789019,MICROSOFT CORP,MSFT,NASDAQ,US,Information Technology,Systems Software,,USD,True
+sp500-sec-cik,789570,MGM Resorts International,MGM,NYSE,US,Consumer Discretionary,Casinos & Gaming,,USD,True
+sp500-sec-cik,796343,ADOBE INC.,ADBE,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,797468,OCCIDENTAL PETROLEUM CORP /DE/,OXY,NYSE,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,798354,FISERV INC,FISV,NASDAQ,US,Financials,Transaction & Payment Processing Services,,USD,True
+sp500-sec-cik,804328,QUALCOMM INC/DE,QCOM,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,811156,CMS ENERGY CORP,CMS,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,813672,CADENCE DESIGN SYSTEMS INC,CDNS,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,814547,FAIR ISAAC CORP,FICO,NYSE,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,815097,Carnival Corp Ltd.,CCL,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,USD,True
+sp500-sec-cik,815556,FASTENAL CO,FAST,NASDAQ,US,Industrials,Trading Companies & Distributors,,USD,True
+sp500-sec-cik,820027,AMERIPRISE FINANCIAL INC,AMP,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,820313,AMPHENOL CORP /DE/,APH,NYSE,US,Information Technology,Electronic Components,,USD,True
+sp500-sec-cik,820318,COHERENT CORP.,COHR,NYSE,US,Information Technology,Electronic Components,,USD,True
+sp500-sec-cik,821189,EOG RESOURCES INC,EOG,NYSE,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,822416,PULTEGROUP INC/MI/,PHM,NYSE,US,Consumer Discretionary,Homebuilding,,USD,True
+sp500-sec-cik,823768,WASTE MANAGEMENT INC,WM,NYSE,US,Industrials,Environmental & Facilities Services,,USD,True
+sp500-sec-cik,827052,EDISON INTERNATIONAL,EIX,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,827054,MICROCHIP TECHNOLOGY INC,MCHP,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,829224,STARBUCKS CORP,SBUX,NASDAQ,US,Consumer Discretionary,Restaurants,,USD,True
+sp500-sec-cik,831001,CITIGROUP INC,C,NYSE,US,Financials,Diversified Banks,,USD,True
+sp500-sec-cik,831259,FREEPORT-MCMORAN INC,FCX,NYSE,US,Materials,Copper,,USD,True
+sp500-sec-cik,832101,IDEX CORP /DE/,IEX,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,833444,Johnson Controls International plc,JCI,NYSE,IE,Industrials,Building Products,,USD,True
+sp500-sec-cik,842023,BIO-TECHNE Corp,TECH,NASDAQ,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,849395,CRH PUBLIC LTD CO,CRH,NYSE,IE,Materials,Construction Materials,,USD,True
+sp500-sec-cik,849399,Gen Digital Inc.,GEN,NASDAQ,US,Information Technology,Systems Software,,USD,True
+sp500-sec-cik,857005,PTC INC.,PTC,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,858877,"CISCO SYSTEMS, INC.",CSCO,NASDAQ,US,Information Technology,Communications Equipment,,USD,True
+sp500-sec-cik,860730,"HCA Healthcare, Inc.",HCA,NYSE,US,Health Care,Health Care Facilities,,USD,True
+sp500-sec-cik,860731,TYLER TECHNOLOGIES INC,TYL,NYSE,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,864749,TRIMBLE INC.,TRMB,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,865752,Monster Beverage Corp,MNST,NASDAQ,US,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,,USD,True
+sp500-sec-cik,866374,FLEX LTD.,FLEX,NASDAQ,US,Information Technology,Electronic Manufacturing Services,,USD,True
+sp500-sec-cik,866787,AUTOZONE INC,AZO,NYSE,US,Consumer Discretionary,Automotive Retail,,USD,True
+sp500-sec-cik,872589,"REGENERON PHARMACEUTICALS, INC.",REGN,NASDAQ,US,Health Care,Biotechnology,,USD,True
+sp500-sec-cik,874716,IDEXX LABORATORIES INC /DE,IDXX,NASDAQ,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,874761,AES CORP,AES,NYSE,US,Utilities,Independent Power Producers & Energy Traders,,USD,True
+sp500-sec-cik,874766,"HARTFORD INSURANCE GROUP, INC.",HIG,NYSE,US,Financials,Property & Casualty Insurance,,USD,True
+sp500-sec-cik,875045,BIOGEN INC.,BIIB,NASDAQ,US,Health Care,Biotechnology,,USD,True
+sp500-sec-cik,875320,VERTEX PHARMACEUTICALS INC / MA,VRTX,NASDAQ,US,Health Care,Biotechnology,,USD,True
+sp500-sec-cik,877212,ZEBRA TECHNOLOGIES CORP,ZBRA,NASDAQ,US,Information Technology,Electronic Equipment & Instruments,,USD,True
+sp500-sec-cik,878927,"OLD DOMINION FREIGHT LINE, INC.",ODFL,NASDAQ,US,Industrials,Cargo Ground Transportation,,USD,True
+sp500-sec-cik,879101,KIMCO REALTY CORP,KIM,NYSE,US,Real Estate,Retail REITs,,USD,True
+sp500-sec-cik,879169,INCYTE CORP,INCY,NASDAQ,US,Health Care,Biotechnology,,USD,True
+sp500-sec-cik,882095,"GILEAD SCIENCES, INC.",GILD,NASDAQ,US,Health Care,Biotechnology,,USD,True
+sp500-sec-cik,882184,HORTON D R INC /DE/,DHI,NYSE,US,Consumer Discretionary,Homebuilding,,USD,True
+sp500-sec-cik,882835,ROPER TECHNOLOGIES INC,ROP,NASDAQ,US,Information Technology,Electronic Equipment & Instruments,,USD,True
+sp500-sec-cik,883241,SYNOPSYS INC,SNPS,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,884887,ROYAL CARIBBEAN CRUISES LTD,RCL,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,USD,True
+sp500-sec-cik,885725,BOSTON SCIENTIFIC CORP,BSX,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,886982,GOLDMAN SACHS GROUP INC,GS,NYSE,US,Financials,Investment Banking & Brokerage,,USD,True
+sp500-sec-cik,895126,EXPAND ENERGY Corp,EXE,NASDAQ,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,895421,MORGAN STANLEY,MS,NYSE,US,Financials,Investment Banking & Brokerage,,USD,True
+sp500-sec-cik,896159,Chubb Ltd,CB,NYSE,CH,Financials,Property & Casualty Insurance,,USD,True
+sp500-sec-cik,896878,INTUIT INC.,INTU,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,898173,O REILLY AUTOMOTIVE INC,ORLY,NASDAQ,US,Consumer Discretionary,Automotive Retail,,USD,True
+sp500-sec-cik,898293,JABIL INC,JBL,NYSE,US,Information Technology,Electronic Manufacturing Services,,USD,True
+sp500-sec-cik,899051,ALLSTATE CORP,ALL,NYSE,US,Financials,Property & Casualty Insurance,,USD,True
+sp500-sec-cik,900075,COPART INC,CPRT,NASDAQ,US,Industrials,Diversified Support Services,,USD,True
+sp500-sec-cik,906107,VIVMARK RESIDENTIAL,VMRK,NYSE,US,Real Estate,Multi-Family Residential REITs,,USD,True
+sp500-sec-cik,906163,NVR INC,NVR,NYSE,US,Consumer Discretionary,Homebuilding,,USD,True
+sp500-sec-cik,906345,CAMDEN PROPERTY TRUST,CPT,NYSE,US,Real Estate,Multi-Family Residential REITs,,USD,True
+sp500-sec-cik,909832,COSTCO WHOLESALE CORP /NEW,COST,NASDAQ,US,Consumer Staples,Consumer Staples Merchandise Retail,,USD,True
+sp500-sec-cik,910521,DECKERS OUTDOOR CORP,DECK,NYSE,US,Consumer Discretionary,Footwear,,USD,True
+sp500-sec-cik,910606,REGENCY CENTERS CORP,REG,NASDAQ,US,Real Estate,Retail REITs,,USD,True
+sp500-sec-cik,912595,MID AMERICA APARTMENT COMMUNITIES INC.,MAA,NYSE,US,Real Estate,Multi-Family Residential REITs,,USD,True
+sp500-sec-cik,914208,Invesco Ltd.,IVZ,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,915913,ALBEMARLE CORP,ALB,NYSE,US,Materials,Specialty Chemicals,,USD,True
+sp500-sec-cik,916076,MARTIN MARIETTA MATERIALS INC,MLM,NYSE,US,Materials,Construction Materials,,USD,True
+sp500-sec-cik,916365,TRACTOR SUPPLY CO /DE/,TSCO,NASDAQ,US,Consumer Discretionary,Other Specialty Retail,,USD,True
+sp500-sec-cik,920148,LABCORP HOLDINGS INC.,LH,NYSE,US,Health Care,Health Care Services,,USD,True
+sp500-sec-cik,920522,"ESSEX PROPERTY TRUST, INC.",ESS,NYSE,US,Real Estate,Multi-Family Residential REITs,,USD,True
+sp500-sec-cik,920760,LENNAR CORP /NEW/,LEN,NYSE,US,Consumer Discretionary,Homebuilding,,USD,True
+sp500-sec-cik,922224,PPL Corp,PPL,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,922621,ERIE INDEMNITY CO,ERIE,NASDAQ,US,Financials,Insurance Brokers,,USD,True
+sp500-sec-cik,927066,DAVITA INC.,DVA,NYSE,US,Health Care,Health Care Services,,USD,True
+sp500-sec-cik,927628,CAPITAL ONE FINANCIAL CORP,COF,NYSE,US,Financials,Consumer Finance,,USD,True
+sp500-sec-cik,927653,MCKESSON CORP,MCK,NYSE,US,Health Care,Health Care Distributors,,USD,True
+sp500-sec-cik,935703,"DOLLAR TREE, INC.",DLTR,NASDAQ,US,Consumer Staples,Consumer Staples Merchandise Retail,,USD,True
+sp500-sec-cik,936340,DTE ENERGY CO,DTE,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,936395,CIENA CORP,CIEN,NYSE,US,Information Technology,Communications Equipment,,USD,True
+sp500-sec-cik,936468,LOCKHEED MARTIN CORP,LMT,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,940944,DARDEN RESTAURANTS INC,DRI,NYSE,US,Consumer Discretionary,Restaurants,,USD,True
+sp500-sec-cik,943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,WAB,NYSE,US,Industrials,Construction Machinery & Heavy Transportation Equipment,,USD,True
+sp500-sec-cik,943819,RESMED INC,RMD,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,946581,TAKE TWO INTERACTIVE SOFTWARE INC,TTWO,NASDAQ,US,Communication Services,Interactive Home Entertainment,,USD,True
+sp500-sec-cik,947484,ARCH CAPITAL GROUP LTD.,ACGL,NASDAQ,BM,Financials,Property & Casualty Insurance,,USD,True
+sp500-sec-cik,1000228,HENRY SCHEIN INC,HSIC,NASDAQ,US,Health Care,Health Care Distributors,,USD,True
+sp500-sec-cik,1000697,WATERS CORP /DE/,WAT,NYSE,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,1001250,ESTEE LAUDER COMPANIES INC,EL,NYSE,US,Consumer Staples,Personal Care Products,,USD,True
+sp500-sec-cik,1002047,"NetApp, Inc.",NTAP,NASDAQ,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,1002910,AMEREN CORP,AEE,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,1004980,PG&E Corp,PCG,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,1013237,FACTSET RESEARCH SYSTEMS INC,FDS,NYSE,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,1013871,"NRG ENERGY, INC.",NRG,NYSE,US,Utilities,Independent Power Producers & Energy Traders,,USD,True
+sp500-sec-cik,1014473,VERISIGN INC/CA,VRSN,NASDAQ,US,Information Technology,Internet Services & Infrastructure,,USD,True
+sp500-sec-cik,1018724,AMAZON COM INC,AMZN,NASDAQ,US,Consumer Discretionary,Broadline Retail,,USD,True
+sp500-sec-cik,1020569,IRON MOUNTAIN INC,IRM,NYSE,US,Real Estate,Other Specialized REITs,,USD,True
+sp500-sec-cik,1022079,QUEST DIAGNOSTICS INC,DGX,NYSE,US,Health Care,Health Care Services,,USD,True
+sp500-sec-cik,1022671,STEEL DYNAMICS INC,STLD,NASDAQ,US,Materials,Steel,,USD,True
+sp500-sec-cik,1024478,"ROCKWELL AUTOMATION, INC",ROK,NYSE,US,Industrials,Electrical Components & Equipment,,USD,True
+sp500-sec-cik,1031296,FIRSTENERGY CORP,FE,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,1032208,SEMPRA,SRE,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,1034054,SBA COMMUNICATIONS CORP,SBAC,NASDAQ,US,Real Estate,Telecom Tower REITs,,USD,True
+sp500-sec-cik,1035002,VALERO ENERGY CORP/TX,VLO,NYSE,US,Energy,Oil & Gas Refining & Marketing,,USD,True
+sp500-sec-cik,1035267,INTUITIVE SURGICAL INC,ISRG,NASDAQ,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,1035443,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",ARE,NYSE,US,Real Estate,Office REITs,,USD,True
+sp500-sec-cik,1035983,COMFORT SYSTEMS USA INC,FIX,NYSE,US,Industrials,Construction & Engineering,,USD,True
+sp500-sec-cik,1037038,RALPH LAUREN CORP,RL,NYSE,US,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,USD,True
+sp500-sec-cik,1037540,"BXP, Inc.",BXP,NYSE,US,Real Estate,Office REITs,,USD,True
+sp500-sec-cik,1037646,METTLER TOLEDO INTERNATIONAL INC/,MTD,NYSE,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,1037868,AMETEK INC/,AME,NYSE,US,Industrials,Electrical Components & Equipment,,USD,True
+sp500-sec-cik,1039684,ONEOK INC /NEW/,OKE,NYSE,US,Energy,Oil & Gas Storage & Transportation,,USD,True
+sp500-sec-cik,1041061,YUM BRANDS INC,YUM,NYSE,US,Consumer Discretionary,Restaurants,,USD,True
+sp500-sec-cik,1043277,"C. H. ROBINSON WORLDWIDE, INC.",CHRW,NASDAQ,US,Industrials,Air Freight & Logistics,,USD,True
+sp500-sec-cik,1045609,"Prologis, Inc.",PLD,NYSE,US,Real Estate,Industrial REITs,,USD,True
+sp500-sec-cik,1045810,NVIDIA CORP,NVDA,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,1047862,CONSOLIDATED EDISON INC,ED,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,1048286,MARRIOTT INTERNATIONAL INC /MD/,MAR,NASDAQ,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,USD,True
+sp500-sec-cik,1048695,"F5, INC.",FFIV,NASDAQ,US,Information Technology,Communications Equipment,,USD,True
+sp500-sec-cik,1048911,FEDEX CORP,FDX,NYSE,US,Industrials,Air Freight & Logistics,,USD,True
+sp500-sec-cik,1050915,"QUANTA SERVICES, INC.",PWR,NYSE,US,Industrials,Construction & Engineering,,USD,True
+sp500-sec-cik,1051470,CROWN CASTLE INC.,CCI,NYSE,US,Real Estate,Telecom Tower REITs,,USD,True
+sp500-sec-cik,1053507,AMERICAN TOWER CORP /MA/,AMT,NYSE,US,Real Estate,Telecom Tower REITs,,USD,True
+sp500-sec-cik,1057352,"COSTAR GROUP, INC.",CSGP,NASDAQ,US,Real Estate,Real Estate Services,,USD,True
+sp500-sec-cik,1058090,CHIPOTLE MEXICAN GRILL INC,CMG,NYSE,US,Consumer Discretionary,Restaurants,,USD,True
+sp500-sec-cik,1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,CTSH,NASDAQ,US,Information Technology,IT Consulting & Other Services,,USD,True
+sp500-sec-cik,1059556,MOODYS CORP /DE/,MCO,NYSE,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,1060391,"REPUBLIC SERVICES, INC.",RSG,NYSE,US,Industrials,Environmental & Facilities Services,,USD,True
+sp500-sec-cik,1063761,SIMON PROPERTY GROUP INC.,SPG,NYSE,US,Real Estate,Retail REITs,,USD,True
+sp500-sec-cik,1065088,EBAY INC,EBAY,NASDAQ,US,Consumer Discretionary,Broadline Retail,,USD,True
+sp500-sec-cik,1065280,NETFLIX INC,NFLX,NASDAQ,US,Communication Services,Movies & Entertainment,,USD,True
+sp500-sec-cik,1067701,"UNITED RENTALS, INC.",URI,NYSE,US,Industrials,Trading Companies & Distributors,,USD,True
+sp500-sec-cik,1067983,BERKSHIRE HATHAWAY INC,BRK-B,NYSE,US,Financials,Multi-Sector Holdings,,USD,True
+sp500-sec-cik,1069183,"AXON ENTERPRISE, INC.",AXON,NASDAQ,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,1069202,LENNOX INTERNATIONAL INC,LII,NYSE,US,Industrials,Building Products,,USD,True
+sp500-sec-cik,1070750,"HOST HOTELS & RESORTS, INC.",HST,NASDAQ,US,Real Estate,Hotel & Resort REITs,,USD,True
+sp500-sec-cik,1071739,CENTENE CORP,CNC,NYSE,US,Health Care,Managed Health Care,,USD,True
+sp500-sec-cik,1075531,Booking Holdings Inc.,BKNG,NASDAQ,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,USD,True
+sp500-sec-cik,1086222,AKAMAI TECHNOLOGIES INC,AKAM,NASDAQ,US,Information Technology,Internet Services & Infrastructure,,USD,True
+sp500-sec-cik,1090012,DEVON ENERGY CORP/DE,DVN,NYSE,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,1090727,UNITED PARCEL SERVICE INC,UPS,NYSE,US,Industrials,Air Freight & Logistics,,USD,True
+sp500-sec-cik,1090872,"AGILENT TECHNOLOGIES, INC.",A,NYSE,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,1091667,"CHARTER COMMUNICATIONS, INC. /MO/",CHTR,NASDAQ,US,Communication Services,Cable & Satellite,,USD,True
+sp500-sec-cik,1093557,DEXCOM INC,DXCM,NASDAQ,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,1094285,TELEDYNE TECHNOLOGIES INC,TDY,NYSE,US,Information Technology,Electronic Equipment & Instruments,,USD,True
+sp500-sec-cik,1095073,"EVEREST GROUP, LTD.",EG,NYSE,BM,Financials,Reinsurance,,USD,True
+sp500-sec-cik,1097149,ALIGN TECHNOLOGY INC,ALGN,NASDAQ,US,Health Care,Health Care Supplies,,USD,True
+sp500-sec-cik,1097864,ON SEMICONDUCTOR CORP,ON,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,1099219,METLIFE INC,MET,NYSE,US,Financials,Life & Health Insurance,,USD,True
+sp500-sec-cik,1099800,Edwards Lifesciences Corp,EW,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,1100682,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",CRL,NYSE,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,1101239,EQUINIX INC,EQIX,NASDAQ,US,Real Estate,Data Center REITs,,USD,True
+sp500-sec-cik,1103982,"Mondelez International, Inc.",MDLZ,NASDAQ,US,Consumer Staples,Packaged Foods & Meats,,USD,True
+sp500-sec-cik,1108524,"Salesforce, Inc.",CRM,NYSE,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,1109357,EXELON CORP,EXC,NASDAQ,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,1110803,"ILLUMINA, INC.",ILMN,NASDAQ,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,1111711,NISOURCE INC.,NI,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,1113169,PRICE T ROWE GROUP INC,TROW,NASDAQ,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,1116132,"TAPESTRY, INC.",TPR,NYSE,US,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,USD,True
+sp500-sec-cik,1120193,"NASDAQ, INC.",NDAQ,NASDAQ,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,1121788,GARMIN LTD,GRMN,NYSE,CH,Consumer Discretionary,Consumer Electronics,,USD,True
+sp500-sec-cik,1123360,GLOBAL PAYMENTS INC,GPN,NYSE,US,Financials,Transaction & Payment Processing Services,,USD,True
+sp500-sec-cik,1126328,PRINCIPAL FINANCIAL GROUP INC,PFG,NASDAQ,US,Financials,Life & Health Insurance,,USD,True
+sp500-sec-cik,1130310,CENTERPOINT ENERGY INC,CNP,NYSE,US,Utilities,Multi-Utilities,,USD,True
+sp500-sec-cik,1133421,NORTHROP GRUMMAN CORP /DE/,NOC,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,1136869,"ZIMMER BIOMET HOLDINGS, INC.",ZBH,NYSE,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,1136893,"Fidelity National Information Services, Inc.",FIS,NYSE,US,Financials,Transaction & Payment Processing Services,,USD,True
+sp500-sec-cik,1137774,PRUDENTIAL FINANCIAL INC,PRU,NYSE,US,Financials,Life & Health Insurance,,USD,True
+sp500-sec-cik,1137789,Seagate Technology Holdings plc,STX,NASDAQ,IE,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,1138118,"CBRE GROUP, INC.",CBRE,NYSE,US,Real Estate,Real Estate Services,,USD,True
+sp500-sec-cik,1140536,WILLIS TOWERS WATSON PLC,WTW,NASDAQ,GB,Financials,Insurance Brokers,,USD,True
+sp500-sec-cik,1140859,"Cencora, Inc.",COR,NYSE,US,Health Care,Health Care Distributors,,USD,True
+sp500-sec-cik,1141391,Mastercard Inc,MA,NYSE,US,Financials,Transaction & Payment Processing Services,,USD,True
+sp500-sec-cik,1145197,INSULET CORP,PODD,NASDAQ,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,1156039,"Elevance Health, Inc.",ELV,NYSE,US,Health Care,Managed Health Care,,USD,True
+sp500-sec-cik,1156375,CME GROUP INC.,CME,NASDAQ,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,1163165,CONOCOPHILLIPS,COP,NYSE,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,1164727,NEWMONT Corp /DE/,NEM,NYSE,US,Materials,Gold,,USD,True
+sp500-sec-cik,1166691,COMCAST CORP,CMCSA,NASDAQ,US,Communication Services,Cable & Satellite,,USD,True
+sp500-sec-cik,1174922,WYNN RESORTS LTD,WYNN,NASDAQ,US,Consumer Discretionary,Casinos & Gaming,,USD,True
+sp500-sec-cik,1175454,"CORPAY, INC.",CPAY,NYSE,US,Financials,Transaction & Payment Processing Services,,USD,True
+sp500-sec-cik,1176948,Ares Management Corp,ARES,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,1260221,TransDigm Group INC,TDG,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,1262039,"Fortinet, Inc.",FTNT,NASDAQ,US,Information Technology,Systems Software,,USD,True
+sp500-sec-cik,1267238,"ASSURANT, INC.",AIZ,NYSE,US,Financials,Multi-line Insurance,,USD,True
+sp500-sec-cik,1274494,"FIRST SOLAR, INC.",FSLR,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,1280452,"MONOLITHIC POWER SYSTEMS, INC.",MPWR,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,1281761,REGIONS FINANCIAL CORP,RF,NYSE,US,Financials,Regional Banks,,USD,True
+sp500-sec-cik,1283699,"T-Mobile US, Inc.",TMUS,NASDAQ,US,Communication Services,Wireless Telecommunication Services,,USD,True
+sp500-sec-cik,1285785,MOSAIC CO,MOS,NYSE,US,Materials,Fertilizers & Agricultural Chemicals,,USD,True
+sp500-sec-cik,1286681,DOMINOS PIZZA INC,DPZ,NASDAQ,US,Consumer Discretionary,Restaurants,,USD,True
+sp500-sec-cik,1289490,Extra Space Storage Inc.,EXR,NYSE,US,Real Estate,Self-Storage REITs,,USD,True
+sp500-sec-cik,1297996,"DIGITAL REALTY TRUST, INC.",DLR,NYSE,US,Real Estate,Data Center REITs,,USD,True
+sp500-sec-cik,1300514,LAS VEGAS SANDS CORP,LVS,NYSE,US,Consumer Discretionary,Casinos & Gaming,,USD,True
+sp500-sec-cik,1318605,"Tesla, Inc.",TSLA,NASDAQ,US,Consumer Discretionary,Automobile Manufacturers,,USD,True
+sp500-sec-cik,1321655,Palantir Technologies Inc.,PLTR,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,1324404,"CF Industries Holdings, Inc.",CF,NYSE,US,Materials,Fertilizers & Agricultural Chemicals,,USD,True
+sp500-sec-cik,1324424,"Expedia Group, Inc.",EXPE,NASDAQ,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,USD,True
+sp500-sec-cik,1326160,Duke Energy CORP,DUK,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,1326801,"Meta Platforms, Inc.",META,NASDAQ,US,Communication Services,Interactive Media & Services,,USD,True
+sp500-sec-cik,1327567,Palo Alto Networks Inc,PANW,NASDAQ,US,Information Technology,Systems Software,,USD,True
+sp500-sec-cik,1327811,"Workday, Inc.",WDAY,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,1335258,"Live Nation Entertainment, Inc.",LYV,NYSE,US,Communication Services,Movies & Entertainment,,USD,True
+sp500-sec-cik,1336920,"Leidos Holdings, Inc.",LDOS,NYSE,US,Industrials,Diversified Support Services,,USD,True
+sp500-sec-cik,1341439,ORACLE CORP,ORCL,NYSE,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,1373715,"ServiceNow, Inc.",NOW,NYSE,US,Information Technology,Systems Software,,USD,True
+sp500-sec-cik,1374310,"Cboe Global Markets, Inc.",CBOE,CBOE,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,1375365,"Super Micro Computer, Inc.",SMCI,NASDAQ,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,1381197,"Interactive Brokers Group, Inc.",IBKR,NASDAQ,US,Financials,Investment Banking & Brokerage,,USD,True
+sp500-sec-cik,1383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",BR,NYSE,US,Industrials,Data Processing & Outsourced Services,,USD,True
+sp500-sec-cik,1385157,TE Connectivity plc,TEL,NYSE,IE,Information Technology,Electronic Manufacturing Services,,USD,True
+sp500-sec-cik,1389170,Targa Resources Corp.,TRGP,NYSE,US,Energy,Oil & Gas Storage & Transportation,,USD,True
+sp500-sec-cik,1390777,Bank of New York Mellon Corp,BNY,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,1393052,VEEVA SYSTEMS INC,VEEV,NYSE,US,Health Care,Health Care Technology,,USD,True
+sp500-sec-cik,1393311,Public Storage,PSA,NYSE,US,Real Estate,Self-Storage REITs,,USD,True
+sp500-sec-cik,1393818,Blackstone Inc.,BX,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,1396009,Vulcan Materials CO,VMC,NYSE,US,Materials,Construction Materials,,USD,True
+sp500-sec-cik,1397187,lululemon athletica inc.,LULU,NASDAQ,CA,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,USD,True
+sp500-sec-cik,1402057,CDW Corp,CDW,NASDAQ,US,Information Technology,Technology Distributors,,USD,True
+sp500-sec-cik,1403161,VISA INC.,V,NYSE,US,Financials,Transaction & Payment Processing Services,,USD,True
+sp500-sec-cik,1403568,"Ulta Beauty, Inc.",ULTA,NASDAQ,US,Consumer Discretionary,Other Specialty Retail,,USD,True
+sp500-sec-cik,1404912,KKR & Co. Inc.,KKR,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,1408198,MSCI Inc.,MSCI,NYSE,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,1410636,"American Water Works Company, Inc.",AWK,NYSE,US,Utilities,Water Utilities,,USD,True
+sp500-sec-cik,1413329,Philip Morris International Inc.,PM,NYSE,US,Consumer Staples,Tobacco,,USD,True
+sp500-sec-cik,1413447,NXP Semiconductors N.V.,NXPI,NASDAQ,NL,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,1415404,EchoStar CORP,ECHO,NASDAQ,US,Communication Services,Wireless Telecommunication Services,,USD,True
+sp500-sec-cik,1418135,Keurig Dr Pepper Inc.,KDP,NASDAQ,US,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,,USD,True
+sp500-sec-cik,1437107,"Warner Bros. Discovery, Inc.",WBD,NASDAQ,US,Communication Services,Broadcasting,,USD,True
+sp500-sec-cik,1442145,"Verisk Analytics, Inc.",VRSK,NASDAQ,US,Industrials,Research & Consulting Services,,USD,True
+sp500-sec-cik,1466258,Trane Technologies plc,TT,NYSE,IE,Industrials,Building Products,,USD,True
+sp500-sec-cik,1467373,Accenture plc,ACN,NYSE,IE,Information Technology,IT Consulting & Other Services,,USD,True
+sp500-sec-cik,1467858,General Motors Co,GM,NYSE,US,Consumer Discretionary,Automobile Manufacturers,,USD,True
+sp500-sec-cik,1474432,"Everpure, Inc.",P,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,1474735,GENERAC HOLDINGS INC.,GNRC,NYSE,US,Industrials,Heavy Electrical Equipment,,USD,True
+sp500-sec-cik,1478242,IQVIA HOLDINGS INC.,IQV,NYSE,US,Health Care,Life Sciences Tools & Services,,USD,True
+sp500-sec-cik,1489393,LyondellBasell Industries N.V.,LYB,NYSE,NL,Materials,Specialty Chemicals,,USD,True
+sp500-sec-cik,1501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",HII,NYSE,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,1506307,"KINDER MORGAN, INC.",KMI,NYSE,US,Energy,Oil & Gas Storage & Transportation,,USD,True
+sp500-sec-cik,1510295,Marathon Petroleum Corp,MPC,NYSE,US,Energy,Oil & Gas Refining & Marketing,,USD,True
+sp500-sec-cik,1513761,Norwegian Cruise Line Holdings Ltd.,NCLH,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,USD,True
+sp500-sec-cik,1521332,Aptiv PLC,APTV,NYSE,CH,Consumer Discretionary,Automotive Parts & Equipment,,USD,True
+sp500-sec-cik,1524472,Xylem Inc.,XYL,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,1534701,Phillips 66,PSX,NYSE,US,Energy,Oil & Gas Refining & Marketing,,USD,True
+sp500-sec-cik,1535527,"CrowdStrike Holdings, Inc.",CRWD,NASDAQ,US,Information Technology,Systems Software,,USD,True
+sp500-sec-cik,1539838,"Diamondback Energy, Inc.",FANG,NASDAQ,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,1543151,"Uber Technologies, Inc",UBER,NYSE,US,Industrials,Passenger Ground Transportation,,USD,True
+sp500-sec-cik,1551152,AbbVie Inc.,ABBV,NYSE,US,Health Care,Biotechnology,,USD,True
+sp500-sec-cik,1551182,Eaton Corp plc,ETN,NYSE,IE,Industrials,Electrical Components & Equipment,,USD,True
+sp500-sec-cik,1555280,Zoetis Inc.,ZTS,NYSE,US,Health Care,Pharmaceuticals,,USD,True
+sp500-sec-cik,1559720,"Airbnb, Inc.",ABNB,NASDAQ,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,USD,True
+sp500-sec-cik,1561550,"Datadog, Inc.",DDOG,NASDAQ,US,Information Technology,Application Software,,USD,True
+sp500-sec-cik,1564708,NEWS CORP,NWSA,NASDAQ,US,Communication Services,Publishing,,USD,True
+sp500-sec-cik,1571949,"Intercontinental Exchange, Inc.",ICE,NYSE,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,1571996,Dell Technologies Inc.,DELL,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,1579241,Allegion plc,ALLE,NYSE,IE,Industrials,Building Products,,USD,True
+sp500-sec-cik,1585689,Hilton Worldwide Holdings Inc.,HLT,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,USD,True
+sp500-sec-cik,1596532,"Arista Networks, Inc.",ANET,NYSE,US,Information Technology,Communications Equipment,,USD,True
+sp500-sec-cik,1601046,"Keysight Technologies, Inc.",KEYS,NYSE,US,Information Technology,Electronic Equipment & Instruments,,USD,True
+sp500-sec-cik,1601712,Synchrony Financial,SYF,NYSE,US,Financials,Consumer Finance,,USD,True
+sp500-sec-cik,1609711,GoDaddy Inc.,GDDY,NYSE,US,Information Technology,Internet Services & Infrastructure,,USD,True
+sp500-sec-cik,1613103,Medtronic plc,MDT,NYSE,IE,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,1633917,"PayPal Holdings, Inc.",PYPL,NASDAQ,US,Financials,Transaction & Payment Processing Services,,USD,True
+sp500-sec-cik,1633978,Lumentum Holdings Inc.,LITE,NASDAQ,US,Information Technology,Communications Equipment,,USD,True
+sp500-sec-cik,1637459,Kraft Heinz Co,KHC,NYSE,US,Consumer Staples,Packaged Foods & Meats,,USD,True
+sp500-sec-cik,1645590,Hewlett Packard Enterprise Co,HPE,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,1652044,Alphabet Inc.,GOOGL,NASDAQ,US,Communication Services,Interactive Media & Services,,USD,True
+sp500-sec-cik,1659166,Fortive Corp,FTV,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,1664703,Bloom Energy Corp,BE,NYSE,US,Industrials,Electrical Components & Equipment,,USD,True
+sp500-sec-cik,1666700,"DuPont de Nemours, Inc.",DD,NYSE,US,Industrials,Industrial Conglomerates,,USD,True
+sp500-sec-cik,1674101,Vertiv Holdings Co,VRT,NYSE,US,Industrials,Electrical Components & Equipment,,USD,True
+sp500-sec-cik,1679788,"Coinbase Global, Inc.",COIN,NASDAQ,US,Financials,Financial Exchanges & Data,,USD,True
+sp500-sec-cik,1682852,"Moderna, Inc.",MRNA,NASDAQ,US,Health Care,Biotechnology,,USD,True
+sp500-sec-cik,1687229,Invitation Homes Inc.,INVH,NYSE,US,Real Estate,Single-Family Residential REITs,,USD,True
+sp500-sec-cik,1690820,CARVANA CO.,CVNA,NYSE,US,Consumer Discretionary,Automotive Retail,,USD,True
+sp500-sec-cik,1692819,Vistra Corp.,VST,NYSE,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,1699150,Ingersoll Rand Inc.,IR,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,1701605,Baker Hughes Co,BKR,NASDAQ,US,Energy,Oil & Gas Equipment & Services,,USD,True
+sp500-sec-cik,1705696,VICI PROPERTIES INC.,VICI,NYSE,US,Real Estate,Hotel & Resort REITs,,USD,True
+sp500-sec-cik,1707925,LINDE PLC,LIN,NASDAQ,GB,Materials,Industrial Gases,,USD,True
+sp500-sec-cik,1711269,"Evergy, Inc.",EVRG,NASDAQ,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,1713445,"Reddit, Inc.",RDDT,NYSE,US,Communication Services,Interactive Media & Services,,USD,True
+sp500-sec-cik,1730168,Broadcom Inc.,AVGO,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,1739940,Cigna Group,CI,NYSE,US,Health Care,Health Care Services,,USD,True
+sp500-sec-cik,1744489,Walt Disney Co,DIS,NYSE,US,Communication Services,Movies & Entertainment,,USD,True
+sp500-sec-cik,1748790,Amcor plc,AMCR,NYSE,GB,Materials,Paper & Plastic Packaging Products & Materials,,USD,True
+sp500-sec-cik,1751008,AppLovin Corp,APP,NASDAQ,US,Communication Services,Advertising,,USD,True
+sp500-sec-cik,1751788,DOW INC.,DOW,NYSE,US,Materials,Commodity Chemicals,,USD,True
+sp500-sec-cik,1754301,Fox Corp,FOXA,NASDAQ,US,Communication Services,Broadcasting,,USD,True
+sp500-sec-cik,1755672,"Corteva, Inc.",CTVA,NYSE,US,Materials,Fertilizers & Agricultural Chemicals,,USD,True
+sp500-sec-cik,1757898,STERIS plc,STE,NYSE,IE,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,1781335,Otis Worldwide Corp,OTIS,NYSE,US,Industrials,Industrial Machinery & Supplies & Components,,USD,True
+sp500-sec-cik,1783180,CARRIER GLOBAL Corp,CARR,NYSE,US,Industrials,Building Products,,USD,True
+sp500-sec-cik,1783879,"Robinhood Markets, Inc.",HOOD,NASDAQ,US,Financials,Investment Banking & Brokerage,,USD,True
+sp500-sec-cik,1792044,Viatris Inc,VTRS,NASDAQ,US,Health Care,Pharmaceuticals,,USD,True
+sp500-sec-cik,1792789,"DoorDash, Inc.",DASH,NASDAQ,US,Consumer Discretionary,Specialized Consumer Services,,USD,True
+sp500-sec-cik,1811074,Texas Pacific Land Corp,TPL,NYSE,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,1835632,"Marvell Technology, Inc.",MRVL,NASDAQ,US,Information Technology,Semiconductors,,USD,True
+sp500-sec-cik,1841666,APA Corp,APA,NASDAQ,US,Energy,Oil & Gas Exploration & Production,,USD,True
+sp500-sec-cik,1858681,"Apollo Global Management, Inc.",APO,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,1868275,Constellation Energy Corp,CEG,NASDAQ,US,Utilities,Electric Utilities,,USD,True
+sp500-sec-cik,1932393,GE HealthCare Technologies Inc.,GEHC,NASDAQ,US,Health Care,Health Care Equipment,,USD,True
+sp500-sec-cik,1944048,Kenvue Inc.,KVUE,NYSE,US,Consumer Staples,Personal Care Products,,USD,True
+sp500-sec-cik,1964738,Solventum Corp,SOLV,NYSE,US,Health Care,Health Care Technology,,USD,True
+sp500-sec-cik,1967680,Veralto Corp,VLTO,NYSE,US,Industrials,Environmental & Facilities Services,,USD,True
+sp500-sec-cik,1973266,"TKO Group Holdings, Inc.",TKO,NYSE,US,Communication Services,Movies & Entertainment,,USD,True
+sp500-sec-cik,1996810,GE Vernova Inc.,GEV,NYSE,US,Industrials,Heavy Electrical Equipment,,USD,True
+sp500-sec-cik,1996862,Bunge Global SA,BG,NYSE,US,Consumer Staples,Agricultural Products & Services,,USD,True
+sp500-sec-cik,2005951,Smurfit Westrock plc,SW,NYSE,IE,Materials,Paper & Plastic Packaging Products & Materials,,USD,True
+sp500-sec-cik,2011641,Ferguson Enterprises Inc. /DE/,FERG,NYSE,US,Industrials,Trading Companies & Distributors,,USD,True
+sp500-sec-cik,2012383,"BlackRock, Inc.",BLK,NYSE,US,Financials,Asset Management & Custody Banks,,USD,True
+sp500-sec-cik,2023554,Sandisk Corp,SNDK,NASDAQ,US,Information Technology,"Technology Hardware, Storage & Peripherals",,USD,True
+sp500-sec-cik,2041610,Paramount Skydance Corp,PSKY,NASDAQ,US,Communication Services,Movies & Entertainment,,USD,True
+sp500-sec-cik,2058873,"Qnity Electronics, Inc.",Q,NYSE,US,Information Technology,Semiconductor Materials & Equipment,,USD,True
+sp500-sec-cik,2082247,"FedEx Freight Holding Company, Inc.",FDXF,NYSE,US,Industrials,Cargo Ground Transportation,,USD,True
+sp500-sec-cik,2089271,Honeywell Aerospace Inc.,HONA,NASDAQ,US,Industrials,Aerospace & Defense,,USD,True
+sp500-sec-cik,34088,Exxon Mobil Corporation,XOM,NYSE,US,Energy,Integrated Oil & Gas,,USD,True

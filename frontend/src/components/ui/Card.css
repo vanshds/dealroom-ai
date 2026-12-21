@@ -1,0 +1,25 @@
+.ui-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.ui-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+}
+
+.ui-card-header h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-ink);
+}
+
+.ui-card-actions {
+  display: flex;
+  gap: 0.5rem;
+}

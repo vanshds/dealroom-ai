@@ -1,0 +1,40 @@
+.ic-materials-page .back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.ic-materials-page h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.ic-materials-page .page-description {
+  margin: 0 0 0.85rem;
+  color: var(--color-ink-muted);
+  max-width: 700px;
+}
+
+.primary-button {
+  background: var(--color-accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: var(--color-danger);
+  font-size: 0.82rem;
+  margin-top: 0.5rem;
+}

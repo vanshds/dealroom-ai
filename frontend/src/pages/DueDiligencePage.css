@@ -1,0 +1,177 @@
+.due-diligence-page .back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.due-diligence-page h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.due-diligence-page .page-description {
+  margin: 0 0 1.25rem;
+  color: var(--color-ink-muted);
+  max-width: 700px;
+}
+
+.dd-ask-form {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.dd-ask-form input[type='text'],
+.dd-ask-form input:not([type]) {
+  flex: 1;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+
+.dd-ask-form label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: var(--color-ink-muted);
+}
+
+.dd-ask-form input[type='number'] {
+  width: 60px;
+  padding: 0.4rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.primary-button {
+  background: var(--color-accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.dd-answer-text {
+  margin: 0.75rem 0;
+  line-height: 1.5;
+}
+
+.dd-evidence-details {
+  margin-top: 1rem;
+  font-size: 0.82rem;
+}
+
+.dd-evidence-item {
+  background: var(--color-surface-muted);
+  border-radius: 6px;
+  padding: 0.5rem 0.7rem;
+  margin-top: 0.5rem;
+}
+
+.risks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.severity-badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  background: var(--color-surface-muted);
+  color: var(--color-ink-muted);
+  margin-bottom: 0.5rem;
+}
+
+.checklist-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.83rem;
+}
+
+.checklist-table th,
+.checklist-table td {
+  padding: 0.45rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.checklist-status {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.checklist-answered {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.checklist-partially_answered {
+  background: #fff6e0;
+  color: #8a6100;
+}
+
+.checklist-insufficient_evidence,
+.checklist-not_reviewed {
+  background: var(--color-surface-muted);
+  color: var(--color-ink-muted);
+}
+
+.summary-section {
+  margin-bottom: 1rem;
+}
+
+.summary-section h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.3rem;
+  font-size: 0.9rem;
+}
+
+.followup-category {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+  margin: 0 0 0.4rem;
+}
+
+.compare-form {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.compare-form select {
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.compare-item {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}

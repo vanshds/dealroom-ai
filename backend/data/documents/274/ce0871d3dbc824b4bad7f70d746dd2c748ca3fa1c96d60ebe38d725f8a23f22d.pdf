@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 6 0 R >> >> /MediaBox [0 0 200 200] /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 6 0 R >> >> /MediaBox [0 0 200 200] /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 6 0 R >> >> /MediaBox [0 0 200 200] /Contents 9 0 R >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Length 341 >>
+stream
+BT /F1 12 Tf 10 100 Td (Apple Inc. Annual Report Excerpt - Risk Factors. The Company is substantially dependent on manufacturing and logistics partners concentrated in a limited number of countries, and any disruption to these operations could materially and adversely affect the Company financial condition and results of operations.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 279 >>
+stream
+BT /F1 12 Tf 10 100 Td (The Company faces intense competition in all markets in which it operates, including but not limited to smartphones, personal computers, and wearable devices, and there is no assurance the Company will be able to compete successfully in the future.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 302 >>
+stream
+BT /F1 12 Tf 10 100 Td (The Company is subject to complex and changing laws and regulations worldwide, including antitrust, data privacy, and tax regulations, and adverse outcomes in current or future legal proceedings could result in material fines or changes to the Company business practices.) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000253 00000 n 
+0000000379 00000 n 
+0000000505 00000 n 
+0000000575 00000 n 
+0000000967 00000 n 
+0000001297 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+1650
+%%EOF

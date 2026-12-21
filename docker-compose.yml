@@ -1,0 +1,25 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: dealroom-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dealroom
+      POSTGRES_PASSWORD: dealroom
+      POSTGRES_DB: dealroom
+    ports:
+      # Host 5433 -> container 5432: 5432 on this host is already used by a
+      # separate, unrelated native PostgreSQL install. The container's own
+      # internal port stays 5432 (unaffected).
+      - "5433:5432"
+    volumes:
+      - dealroom_db_data:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dealroom -d dealroom"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  dealroom_db_data:

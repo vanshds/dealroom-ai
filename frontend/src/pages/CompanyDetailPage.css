@@ -1,0 +1,131 @@
+.company-detail-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.detail-header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: var(--color-ink);
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 0 0 1.5rem;
+}
+
+.detail-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.detail-field-full {
+  grid-column: 1 / -1;
+}
+
+.detail-field dt {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-ink-muted);
+}
+
+.detail-field dd {
+  margin: 0;
+  color: var(--color-ink);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+.detail-field dd a {
+  color: var(--color-accent);
+}
+
+.financial-placeholder {
+  background: var(--color-accent-muted);
+  border: 1px dashed var(--color-accent);
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.financial-placeholder h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  color: var(--color-ink);
+}
+
+.detail-workspace {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.workspace-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.workspace-links a {
+  background: var(--color-accent-muted);
+  color: var(--color-accent);
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.workspace-links a:hover {
+  background: var(--color-accent);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .company-detail-page {
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.create-deal-button {
+  display: inline-block;
+  margin-top: 1rem;
+  text-decoration: none;
+}

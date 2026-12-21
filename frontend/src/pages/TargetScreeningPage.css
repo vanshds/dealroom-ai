@@ -1,0 +1,33 @@
+.target-screening-page .page-eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--color-accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.screening-home-link {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: var(--color-ink-muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.screening-home-link:hover {
+  color: var(--color-accent);
+}
+
+.screening-result-summary {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.screening-criteria {
+  margin: 0.4rem 0 1.25rem;
+  color: var(--color-ink-muted);
+  font-size: 0.85rem;
+}

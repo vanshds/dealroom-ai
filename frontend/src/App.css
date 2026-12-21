@@ -1,0 +1,65 @@
+.app-shell {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.app-header h1 {
+  margin-bottom: 0.25rem;
+}
+
+.tagline {
+  margin: 0 0 1rem;
+  color: var(--color-ink-muted);
+}
+
+.status-pill {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-family: monospace;
+}
+
+.status-checking {
+  background: var(--color-surface-muted);
+  color: var(--color-ink-muted);
+}
+
+.status-online {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.status-offline {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.foundation-note {
+  margin: 2rem 0 1rem;
+  font-size: 0.9rem;
+  color: var(--color-ink-faint);
+}
+
+.workflow-stages {
+  display: grid;
+  gap: 0.5rem;
+  padding-left: 1.5rem;
+}
+
+.workflow-stages li {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.workflow-stages a {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.workflow-stages a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,7 @@
+-- Runs automatically the first time the Postgres container initializes its
+-- data volume (docker-entrypoint-initdb.d convention).
+--
+-- Phase 0 creates no extensions and no tables: schema is owned by Alembic
+-- migrations in backend/alembic/versions. pgvector will be enabled here
+-- (CREATE EXTENSION IF NOT EXISTS vector;) once the AI/RAG layer is built -
+-- see docs/architecture/initial-architecture.md for the plan.

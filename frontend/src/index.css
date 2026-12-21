@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-ink: #0f172a;
+  --color-ink-muted: #475569;
+  --color-ink-faint: #94a3b8;
+  --color-border: #e2e8f0;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-accent: #1d4ed8;
+  --color-accent-muted: #eff4ff;
+  --color-success: #1a7f37;
+  --color-success-bg: #e3f7e9;
+  --color-danger: #b42318;
+  --color-danger-bg: #fbe9e9;
+
+  --font-sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background: var(--color-surface-muted);
+  font-family: var(--font-sans);
+}

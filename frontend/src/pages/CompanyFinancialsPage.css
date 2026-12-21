@@ -1,0 +1,82 @@
+.financials-page .back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.financials-page .page-header h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.financials-page .page-description {
+  margin: 0 0 1.25rem;
+  color: var(--color-ink-muted);
+  max-width: 700px;
+}
+
+.period-filter {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.period-filter button {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+  color: var(--color-ink-muted);
+}
+
+.period-filter .filter-active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: white;
+}
+
+.statement-block {
+  margin-bottom: 1.25rem;
+}
+
+.statement-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.4rem;
+}
+
+.statement-header h4 {
+  margin: 0;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+
+.statement-provenance {
+  font-size: 0.72rem;
+  color: var(--color-ink-faint);
+}
+
+.statement-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.statement-table th {
+  text-align: left;
+  padding: 0.35rem;
+  color: var(--color-ink-muted);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.statement-table td {
+  padding: 0.35rem;
+  border-bottom: 1px solid var(--color-border);
+}

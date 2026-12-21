@@ -1,0 +1,52 @@
+.citation-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.citation-item {
+  background: var(--color-surface-muted);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.8rem;
+}
+
+.citation-doc {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.citation-meta {
+  color: var(--color-ink-muted);
+  font-size: 0.75rem;
+}
+
+.citation-source {
+  color: var(--color-ink-faint);
+  font-size: 0.72rem;
+  font-family: monospace;
+  word-break: break-all;
+}
+
+.citation-empty {
+  color: var(--color-ink-faint);
+  font-style: italic;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.citation-link {
+  color: var(--color-accent);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.citation-link:hover {
+  text-decoration: underline;
+}

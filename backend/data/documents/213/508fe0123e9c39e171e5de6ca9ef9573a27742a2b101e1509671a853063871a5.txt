@@ -1,0 +1,8 @@
+SYNTHETIC DEMO DOCUMENT - invented for product demonstration; not a real filing, report or statement.
+
+COMMERCIAL AND OPERATIONAL DUE DILIGENCE MEMO - NORDSON CORP
+Customers: concentration is a key risk because the largest customers renew annually and several contracts include termination for convenience.
+Suppliers: a single-source supplier provides a critical component, creating supply chain disruption risk; dual sourcing is planned.
+Technology: legacy ERP systems require migration and integration complexity is expected to be high.
+Cyber: a ransomware incident in the prior year caused a short production outage; data privacy controls have since been strengthened.
+People: attrition among key employees increased and retention agreements are being negotiated; management succession is not fully defined.

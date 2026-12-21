@@ -1,0 +1,24 @@
+.analysis-page .back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.analysis-page .page-header h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.analysis-page .page-description {
+  margin: 0 0 0.75rem;
+  color: var(--color-ink-muted);
+  max-width: 700px;
+}
+
+.period-note {
+  font-size: 0.82rem;
+  color: var(--color-ink-muted);
+  margin: 0 0 1.25rem;
+}

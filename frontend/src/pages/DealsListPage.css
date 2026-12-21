@@ -1,0 +1,47 @@
+.deals-list-page .page-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.deals-list-page h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+}
+
+.deals-list-page .page-description {
+  margin: 0;
+  color: var(--color-ink-muted);
+  max-width: 600px;
+}
+
+.deals-list-page .primary-button {
+  background: var(--color-accent);
+  color: white;
+  text-decoration: none;
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.deal-summary {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: var(--color-ink-muted);
+}
+
+.deal-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.deal-links a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
