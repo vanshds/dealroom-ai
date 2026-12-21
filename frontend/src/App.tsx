@@ -11,6 +11,7 @@ import { PlannerPage } from './portfolio/PlannerPage'
 import { ResearchHome, ResearchPage } from './portfolio/ResearchPage'
 import { AlgoBuilder, AlgoCompare, AlgoHome } from './portfolio/AlgoPages'
 import { AlgoLibrary } from './portfolio/AlgoLibrary'
+import { RequireLogin } from './components/RequireLogin'
 import { AlgoStrategyPage } from './portfolio/AlgoStrategyPage'
 import { AppShell } from './components/layout/AppShell'
 import { HomePage } from './pages/HomePage'
@@ -63,7 +64,7 @@ function App() {
         <Route path=":id" element={<PortfolioDetailPage />} />
         <Route path=":id/edit" element={<PortfolioEditorPage />} />
       </Route>
-      <Route element={<AppShell />}>
+      <Route element={<RequireLogin><AppShell /></RequireLogin>}>
         <Route path="/legacy-home" element={<HomePage />} />
         <Route path="/dashboard" element={<DashboardPage />} />
 

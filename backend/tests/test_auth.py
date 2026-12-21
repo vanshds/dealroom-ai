@@ -36,3 +36,9 @@ def test_wrong_password_and_logout(api_client):
     assert bad.status_code == 401
     api_client.post("/api/v1/auth/logout")
     assert api_client.get("/api/v1/auth/me").status_code == 401
+
+
+def test_dealroom_workspace_api_requires_login(api_client):
+    for path in ("/api/v1/deals", "/api/v1/companies", "/api/v1/documents/1", "/api/v1/valuation/1", "/api/v1/due-diligence/1"):
+        assert api_client.get(path).status_code == 401, path
+    assert api_client.get("/api/v1/health").status_code == 200  # liveness stays public for load balancers
