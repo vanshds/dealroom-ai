@@ -4,6 +4,7 @@ services:
     name: dealroom-api
     runtime: docker
     plan: free
+    region: singapore  # keep next to the Neon database
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
     healthCheckPath: /api/v1/health
