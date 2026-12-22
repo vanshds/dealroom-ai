@@ -112,7 +112,7 @@ function Simulator({ a }: { a: Analysis }) {
         <Kpi label="CAGR" value={sm.annualized_return.value === null ? 'n/a' : pct(sm.annualized_return.value, 1, true)} sub={sm.annualized_return.reason ?? `${sm.days_held} days, total-return basis`} />
         {bench.available && <Kpi label={`vs ${bench.price_label}`} value={pct(bench.excess_price_return, 1, true)} tone={tone(bench.excess_price_return)} sub={`price return ${pct(bench.portfolio_price_return, 1, true)} vs ${pct(bench.total_return, 1, true)}`} />}
       </div>
-      <HighLow dates={view.dates} total={shown} holdings={view.holdings} ccy={ccy} range={range} daily={/daily/i.test(s.resolution)} />
+      <HighLow dates={view.dates} total={shown} basis={basis} holdings={view.holdings} ccy={ccy} range={range} daily={/daily/i.test(s.resolution)} />
       <Card title="Holdings — per-security reconstruction">
         <div className="pf-scroll">
           <table className="pf-table">
@@ -150,7 +150,7 @@ function Metrics({ a }: { a: Analysis }) {
     { name: 'Beta', metric: r.beta, fmt: (v) => num(v), what: `Sensitivity of daily returns to the ${a.metrics.benchmark.label}; 1.0 moves with it. Needs at least 60 overlapping days.` },
     { name: 'Sharpe ratio', metric: r.sharpe, fmt: (v) => num(v), what: 'Excess return per unit of total volatility, using the assumed risk-free rate.', hint: r.sharpe.note },
     { name: 'Sortino ratio', metric: r.sortino, fmt: (v) => num(v), what: 'Like Sharpe, but only downside volatility counts as risk.' },
-    { name: 'Maximum drawdown', metric: r.max_drawdown, fmt: (v) => pct(v), what: 'Largest peak-to-trough fall in portfolio value over the period.', hint: r.max_drawdown.peak_date ? `${fdate(r.max_drawdown.peak_date)} → ${fdate(r.max_drawdown.trough_date)}${r.max_drawdown.recovery_date ? `, recovered ${fdate(r.max_drawdown.recovery_date)}` : ', not yet recovered'}` : null },
+    { name: 'Maximum drawdown', metric: r.max_drawdown, fmt: (v) => pct(v), what: 'Largest peak-to-trough fall over the whole period, with dividends included. The Performance tab shows a price-only figure until you pick Total return.', hint: r.max_drawdown.peak_date ? `${fdate(r.max_drawdown.peak_date)} → ${fdate(r.max_drawdown.trough_date)}${r.max_drawdown.recovery_date ? `, recovered ${fdate(r.max_drawdown.recovery_date)}` : ', not yet recovered'}` : null },
     { name: 'Downside deviation', metric: r.downside_deviation, fmt: (v) => pct(v), what: 'Annualized volatility of returns below the risk-free rate; ignores upside moves.' },
     { name: 'Average correlation', metric: c.average_correlation, fmt: (v) => num(v), what: 'Mean pairwise correlation of holding returns. Lower values mean holdings diversify each other.' },
     { name: 'VaR 95% (1-day)', metric: r.var.var_pct, fmt: (v) => pct(v, 2), what: 'Historical-simulation loss threshold: on 95% of days the loss was smaller.', hint: r.var.var_amount.value ? `≈ ${money(r.var.var_amount.value, a.portfolio.base_currency)} on today’s value` : null },
@@ -198,7 +198,7 @@ function Metrics({ a }: { a: Analysis }) {
           <div style={{ height: 10 }} />
           <HBars rows={c.currency_exposure.map((x) => ({ name: x.name, value: x.weight }))} format={(v) => pct(v, 0)} />
         </Card>
-        <Card title="Drawdown">
+        <Card title="Drawdown (includes dividends)">
           {a.series && <LineChart dates={a.series.dates} series={[{ name: 'Drawdown', values: a.series.drawdown, color: '#d13b5a' }]} format={(v) => pct(v, 0)} height={200} area />}
           {a.drawdown_episodes.map((e, i) => <div key={i} className="pf-note">{pct(e.depth)} — peak {fdate(e.peak_date)}, trough {fdate(e.trough_date)}, {e.recovery_date ? `recovered ${fdate(e.recovery_date)}` : 'not yet recovered'}</div>)}
         </Card>

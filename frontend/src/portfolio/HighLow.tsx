@@ -23,7 +23,7 @@ function stats(dates: string[], values: number[]): Stats | null {
   return s
 }
 
-export function HighLow({ dates, total, holdings, ccy, range, daily }: { dates: string[]; total: number[]; holdings: Record<string, number[]>; ccy: string; range: string; daily: boolean }) {
+export function HighLow({ dates, total, basis, holdings, ccy, range, daily }: { dates: string[]; total: number[]; basis: 'total' | 'price'; holdings: Record<string, number[]>; ccy: string; range: string; daily: boolean }) {
   const all = stats(dates, total)
   if (!all) return null
   const step = daily ? 'day' : 'step'
@@ -33,7 +33,7 @@ export function HighLow({ dates, total, holdings, ccy, range, daily }: { dates: 
         <Kpi label="Highest value" value={money(all.high, ccy)} sub={`on ${fdate(all.highOn)}`} />
         <Kpi label="Lowest value" value={money(all.low, ccy)} sub={`on ${fdate(all.lowOn)}`} />
         <Kpi label="Now vs highest" value={pct(all.now / all.high - 1, 1, true)} tone={tone(all.now / all.high - 1)} sub={money(all.now - all.high, ccy)} />
-        <Kpi label="Biggest fall from a peak" value={pct(all.fall, 1, true)} tone={tone(all.fall)} sub={`${fdate(all.fallFrom)} → ${fdate(all.fallTo)}`} />
+        <Kpi label={`Biggest fall (${basis === 'total' ? 'with' : 'without'} dividends)`} value={pct(all.fall, 1, true)} tone={tone(all.fall)} sub={`${fdate(all.fallFrom)} → ${fdate(all.fallTo)}`} />
         <Kpi label={`Best ${step}`} value={pct(all.best, 1, true)} tone={tone(all.best)} sub={fdate(all.bestOn)} />
         <Kpi label={`Worst ${step}`} value={pct(all.worst, 1, true)} tone={tone(all.worst)} sub={fdate(all.worstOn)} />
       </div>
