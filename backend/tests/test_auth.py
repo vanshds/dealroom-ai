@@ -42,3 +42,20 @@ def test_dealroom_workspace_api_requires_login(api_client):
     for path in ("/api/v1/deals", "/api/v1/companies", "/api/v1/documents/1"):
         assert api_client.get(path).status_code == 401, path
     assert api_client.get("/api/v1/health").status_code == 200  # liveness stays public for load balancers
+
+
+def test_shared_workspace_is_limited_to_the_team(api_client, monkeypatch):
+    from app.core.config import get_settings
+
+    settings = get_settings()
+    monkeypatch.setattr(settings, "dealroom_team_emails", "Team@example.test")
+    _register(api_client, "outsider@example.test")
+    assert api_client.get("/api/v1/deals").status_code == 403
+    assert api_client.get("/api/v1/auth/me").json()["dealroom"] is False
+    assert api_client.get("/api/v1/portfolio/portfolios").status_code == 200  # Portfolio AI stays open to every account
+    api_client.cookies.clear()
+    _register(api_client, "team@example.test")
+    assert api_client.get("/api/v1/deals").status_code == 200
+    monkeypatch.setattr(settings, "dealroom_team_emails", "")
+    monkeypatch.setattr(settings, "environment", "production")
+    assert api_client.get("/api/v1/deals").status_code == 403  # no list in production: closed

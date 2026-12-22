@@ -10,7 +10,7 @@ from app.core.config import get_settings
 from app.db.seed import seed_companies
 from app.db.session import SessionLocal, engine
 from app.main import app
-from app.portfolio.auth import require_user
+from app.portfolio.auth import require_team, require_user
 
 
 @pytest.fixture
@@ -151,5 +151,7 @@ def signed_in(request) -> Generator[None, None, None]:
     """Tests run as signed in, except the auth tests themselves."""
     if "test_auth" not in request.node.nodeid:
         app.dependency_overrides[require_user] = lambda: None
+        app.dependency_overrides[require_team] = lambda: None
     yield
     app.dependency_overrides.pop(require_user, None)
+    app.dependency_overrides.pop(require_team, None)

@@ -262,5 +262,6 @@ docker compose -f docker-compose.prod.yml exec backend python -m app.db.seed   #
 
 - Terminate HTTPS in front of the `web` service (platform load balancer or reverse proxy) and forward `X-Forwarded-Proto`. Login cookies are marked `Secure`, so the site will not keep a login over plain HTTP.
 - `JWT_SECRET` is mandatory in production; the API refuses to start login without it. Keep real API keys only in `.env.production` or the host's secret store, never in git.
-- Back up the `dealroom_prod_db` volume.
+- Back up the `dealroom_prod_db` and `dealroom_documents` volumes.
+- The DealRoom workspace (deals, documents) is shared, so it is limited to `DEALROOM_TEAM_EMAILS`; left empty, nobody gets in. Register those accounts yourself straight after deploying, because emails are not verified. Portfolio AI data is separate per user.
 - The whole site is behind login: Portfolio AI, the Algorithm Lab and the DealRoom workspace all require an account (the API returns 401 otherwise). Anyone can register; if you want invite-only access, restrict `/api/v1/auth/register` at your proxy.

@@ -29,6 +29,9 @@ services:
       DEBUG: "false"
       COOKIE_SECURE: "1"
       DATABASE_URL: postgresql+psycopg://dealroom:${POSTGRES_PASSWORD}@db:5432/dealroom
+      DOCUMENT_STORAGE_PATH: /data/documents
+    volumes:
+      - dealroom_documents:/data/documents
     depends_on:
       db:
         condition: service_healthy
@@ -45,3 +48,4 @@ services:
 
 volumes:
   dealroom_prod_db:
+  dealroom_documents:

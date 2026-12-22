@@ -142,3 +142,37 @@ def test_portfolio_test_run_end_to_end(db_session, market):
     assert any(i["title"] == "Answer" for i in algo_learn.explain_run(r)["items"])
     bad = run(db_session, st, "portfolio_test", portfolio_id=999999)
     assert bad.status == "failed" and "not found" in bad.error
+
+
+def test_losing_on_unseen_data_fails_validation(db_session, market):
+    st = svc.create_strategy(db_session, momentum_spec())
+    run(db_session, st, "backtest")
+    wf = run(db_session, st, "walkforward", train_years=1, test_years=1, step_years=1)
+    losing = dict(wf.result)
+    losing["summary"] = {**wf.result["summary"], "flag": None, "cagr": {"in_sample": -0.05, "out_of_sample": -0.08}, "sharpe": {"in_sample": -0.3, "out_of_sample": -0.6}}
+    wf.result = losing
+    db_session.commit()
+    s = algo_learn.validation_status(db_session, svc.get_version(db_session, st.id))
+    assert s["status"] == "needs_work" and "did not make money" in " ".join(c["detail"] for c in s["checks"])
+    assert any(i["title"] == "Lost money on unseen data" for i in algo_learn.explain_run(wf)["items"])
+
+
+def test_held_portfolio_uses_share_counts_not_todays_weights():
+    idx = pd.date_range("2022-01-03", periods=3, freq="B")
+    panel = pd.DataFrame({"UP": [10.0, 20.0, 40.0], "FLAT": [10.0, 10.0, 10.0]}, index=idx)
+    # one share of each today is worth 40 and 10; on the first day they were worth 10 and 10
+    w = algo_portfolio.start_weights(panel, {"UP": 0.8, "FLAT": 0.2}, idx[0], idx[-1])
+    assert w["UP"] == pytest.approx(w["FLAT"])
+
+
+def test_interrupted_runs_are_failed(db_session, market):
+    import datetime as dt
+
+    st = svc.create_strategy(db_session, momentum_spec())
+    fresh = svc.create_run(db_session, st.id, "backtest")
+    assert svc.get_run(db_session, fresh.id).status == "queued"  # a recent run is left alone while serving
+    old = svc.create_run(db_session, st.id, "backtest")
+    old.created_at = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=3)
+    db_session.commit()
+    assert svc.get_run(db_session, old.id).status == "failed" and "Interrupted" in old.error
+    assert svc.fail_unfinished(db_session, older_than=None, strategy_id=st.id) == 1 and fresh.status == "failed"

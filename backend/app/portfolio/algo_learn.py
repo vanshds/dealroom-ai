@@ -96,6 +96,8 @@ def explain_walkforward(res: dict) -> list[dict]:
     if s.get("flag"):
         out.append(_item("Why the score dropped", s["flag"] + " Rules tuned to the past often capture noise that does not repeat. The usual remedies are fewer parameters, simpler rules, longer look-backs and a wider universe, "
                          "not a better-looking parameter.", "warn"))
+    elif _lost_money(s):
+        out.append(_item("Lost money on unseen data", "The rule did not earn a positive return for its risk on data it had not seen, so it does not pass, however consistent it was.", "warn"))
     elif ret is not None:
         out.append(_item("Held up out of sample", "Performance on unseen data stayed close to the fitted data, which is what a rule capturing something real tends to look like. It is encouraging, not a guarantee.", "good"))
     chosen = {tuple(sorted((r.get("chosen_params") or {}).items())) for r in res.get("rows", []) if r.get("chosen_params")}
@@ -168,6 +170,12 @@ def explain_run(run: AlgoRun) -> dict:
 MIN_WINDOWS = 2
 
 
+def _lost_money(summary: dict) -> bool:
+    """True unless both the unseen-data return and Sharpe are positive (a missing figure does not count as positive)."""
+    cagr, sharpe = _g(summary, "cagr", "out_of_sample"), _g(summary, "sharpe", "out_of_sample")
+    return cagr is None or sharpe is None or cagr <= 0 or sharpe <= 0
+
+
 def _latest(db: Session, version: AlgoVersion, kind: str) -> AlgoRun | None:
     return db.scalars(select(AlgoRun).where(AlgoRun.version_id == version.id, AlgoRun.kind == kind, AlgoRun.status == "completed").order_by(AlgoRun.id.desc())).first()
 
@@ -197,6 +205,9 @@ def validation_status(db: Session, version: AlgoVersion) -> dict:
                            "detail": f"Only {n} window(s) could be evaluated; at least {MIN_WINDOWS} are needed. The history is too short or the rule selected nothing."})
         elif s.get("flag"):
             checks.append({"key": "walkforward", "label": "Walk-forward test on unseen data", "state": "fail", "required": True, "action": "walkforward", "detail": s["flag"]})
+        elif _lost_money(s):
+            checks.append({"key": "walkforward", "label": "Walk-forward test on unseen data", "state": "fail", "required": True, "action": "walkforward",
+                           "detail": f"The rule did not make money on unseen data (average CAGR {_pc(_g(s, 'cagr', 'out_of_sample'), 1, True)}, Sharpe {_n(_g(s, 'sharpe', 'out_of_sample'))})."})
         else:
             ret = s.get("sharpe_retention")
             checks.append({"key": "walkforward", "label": "Walk-forward test on unseen data", "state": "pass", "required": True, "action": "walkforward",

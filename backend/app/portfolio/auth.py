@@ -15,6 +15,7 @@ import secrets
 from pathlib import Path
 
 import jwt
+from app.core.config import get_settings
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
 from pydantic import BaseModel
 from sqlalchemy import DateTime, String, event, func, select
@@ -146,6 +147,22 @@ def logout(response: Response):
     response.delete_cookie(COOKIE)
 
 
+def in_team(email: str) -> bool:
+    """The DealRoom workspace is one shared space. With a team list, only those accounts get in; without one it is open in
+    development and closed in production, so a public sign-up can never read the team's deals by default."""
+    settings = get_settings()
+    team = {e.strip().lower() for e in settings.dealroom_team_emails.split(",") if e.strip()}
+    if team:
+        return email.lower() in team
+    return settings.environment.lower() != "production"
+
+
+def require_team(user: User = Depends(require_user)) -> User:
+    if not in_team(user.email):
+        raise HTTPException(403, "This workspace is limited to the DealRoom team.")
+    return user
+
+
 @router.get("/me")
 def me(user: User = Depends(require_user)):
-    return {"email": user.email}
+    return {"email": user.email, "dealroom": in_team(user.email)}

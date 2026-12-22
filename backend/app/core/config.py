@@ -21,6 +21,8 @@ class Settings(BaseSettings):
     # General
     app_name: str = "DealRoom AI"
     environment: str = Field(default="development")
+    # Comma-separated emails allowed into the shared DealRoom workspace (deals and documents have no per-user owner).
+    dealroom_team_emails: str = Field(default="")
     debug: bool = Field(default=True)
     api_v1_prefix: str = "/api/v1"
 

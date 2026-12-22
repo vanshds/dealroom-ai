@@ -44,6 +44,14 @@ def hold_curve(panel: pd.DataFrame, weights: dict[str, float], start: pd.Timesta
     return value
 
 
+def start_weights(panel: pd.DataFrame, weights: dict[str, float], start: pd.Timestamp, end: pd.Timestamp) -> dict[str, float]:
+    """Turn today's value weights into the weights the same share counts had on `start`. Using today's weights at a past date
+    would hand the held portfolio more of whatever later rose the most, which is hindsight."""
+    sub = panel.loc[(panel.index >= start) & (panel.index <= end)].ffill()
+    first, last = sub.iloc[0], sub.iloc[-1]
+    return {s: w * float(first[s]) / float(last[s]) for s, w in weights.items() if s in sub.columns and not math.isnan(first[s]) and not math.isnan(last[s]) and last[s] > 0}
+
+
 def _action(cur: float, new: float) -> str:
     if new <= 0 and cur > 0:
         return "exit"
@@ -77,7 +85,7 @@ def compare_on_holdings(panel: pd.DataFrame, spec: StrategySpec, weights: dict[s
     gross = bt.run_backtest(panel, spec, start=start, capital=capital, ctx=ctx, benchmark=benchmark, sectors=sectors, zero_costs=True, detail=True)
     eq = net["_equity"]
     t0, t1 = eq.index[0], eq.index[-1]
-    hold = hold_curve(panel, weights, t0, t1, capital, spec.costs.per_side_bps()).reindex(eq.index).ffill()
+    hold = hold_curve(panel, start_weights(panel, weights, t0, t1), t0, t1, capital, spec.costs.per_side_bps()).reindex(eq.index).ffill()
     hold_m = bt.compute_metrics(hold, benchmark, capital, capital * spec.costs.per_side_bps() / 10_000, capital, [])
     sm = net["metrics"]
     s_tot, h_tot = sm["total_return"], hold_m["total_return"]
@@ -108,4 +116,5 @@ def compare_on_holdings(panel: pd.DataFrame, spec: StrategySpec, weights: dict[s
             "table": [{"label": "Rule (net of costs)", "total_return": s_tot, "cagr": s_cagr, "volatility": sm["volatility"]["value"], "sharpe": s_sh, "max_drawdown": s_dd, "final_value": sm["final_value"]},
                       {"label": "Portfolio held unchanged", "total_return": h_tot, "cagr": h_cagr, "volatility": hold_m["volatility"]["value"], "sharpe": h_sh, "max_drawdown": h_dd, "final_value": hold_m["final_value"]}],
             "verdict": {"beat_hold": beat, "excess_total_return": s_tot - h_tot, "cost_drag": drag, "headline": headline, "lines": lines},
-            "metrics": net["metrics"], "survivorship_bias": net.get("survivorship_bias"), "today": today_signal(spec, ctx, panel, current_w), "notes": []}
+            "metrics": net["metrics"], "survivorship_bias": net.get("survivorship_bias"), "today": today_signal(spec, ctx, panel, current_w),
+            "notes": ["\"Held unchanged\" means the number of shares you hold today, held for the whole window. Which stocks you hold was still chosen with hindsight."]}

@@ -113,6 +113,7 @@ def summarize_run(r: AlgoRun) -> dict:
 
 
 def strategy_view(db: Session, st: AlgoStrategy) -> dict:
+    fail_unfinished(db, strategy_id=st.id)
     runs = list(db.scalars(select(AlgoRun).where(AlgoRun.strategy_id == st.id).order_by(AlgoRun.id.desc())))
     versions = []
     for v in st.versions:
@@ -193,7 +194,7 @@ def _portfolio_test(db: Session, spec: StrategySpec, params: dict, provider, fet
     prep = prepare(db, hspec, start, None, provider, fetcher)
     hspec, notes2 = algo_portfolio.holdings_spec(hspec, prep["symbols"], None)
     res = algo_portfolio.compare_on_holdings(prep["panel"], hspec, weights, capital=float(params.get("capital", 100_000)), start=start, ctx=prep["ctx"], benchmark=prep["benchmark"], sectors=prep["sectors"])
-    res["notes"] = notes + [n for n in notes2 if n not in notes] + prep["notes"] + ["A recently listed holding shortens the usable price history, and so the test window."]
+    res["notes"] = res["notes"] + notes + [n for n in notes2 if n not in notes] + prep["notes"] + ["A recently listed holding shortens the usable price history, and so the test window."]
     res["portfolio"] = {"id": portfolio.id, "name": portfolio.name, "holdings": len(weights), "weights": weights}
     res["data"] = {"symbols_used": len(prep["symbols"]), "symbols_skipped": prep["skipped"]}
     return res
@@ -285,8 +286,30 @@ def run_in_background(run_id: int) -> None:
     _executor.submit(work)
 
 
+STALE_AFTER = dt.timedelta(minutes=60)
+INTERRUPTED = "Interrupted before it finished (the server restarted or the run stalled). Start it again."
+
+
+def fail_unfinished(db: Session, older_than: dt.timedelta | None = STALE_AFTER, strategy_id: int | None = None) -> int:
+    """Background runs live in the server process, so a restart orphans them. Mark unfinished ones failed: all of them at
+    start-up (older_than=None), and only long-overdue ones while serving."""
+    q = select(AlgoRun).where(AlgoRun.status.in_(("queued", "running")))
+    if older_than is not None:
+        q = q.where(AlgoRun.created_at < dt.datetime.now(dt.timezone.utc) - older_than)
+    if strategy_id is not None:
+        q = q.where(AlgoRun.strategy_id == strategy_id)
+    stale = list(db.scalars(q))
+    for r in stale:
+        r.status, r.progress, r.error, r.finished_at = "failed", 1.0, INTERRUPTED, dt.datetime.now(dt.timezone.utc)
+    if stale:
+        db.commit()
+    return len(stale)
+
+
 def get_run(db: Session, run_id: int) -> AlgoRun:
     r = db.get(AlgoRun, run_id)
+    if r is not None and r.status in ("queued", "running"):
+        fail_unfinished(db, strategy_id=r.strategy_id)
     if r is None:
         raise AlgoNotFound(f"Run {run_id} not found.")
     return r
