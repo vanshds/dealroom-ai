@@ -545,7 +545,8 @@ class TestIngestionIntegration:
             CompanyCreate(legal_name="No Ticker Corp", country="US", currency="USD"),
         )
         db_session.flush()
-        result = ingest_company_market_data(db_session, company.id)
+        # pass an adapter: building the real one needs an API key, which CI does not have
+        result = ingest_company_market_data(db_session, company.id, adapter=MagicMock())
         assert result["status"] == "skipped"
         assert "ticker" in result["reason"].lower()
 
