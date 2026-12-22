@@ -271,7 +271,7 @@ docker compose -f docker-compose.prod.yml exec backend python -m app.db.seed   #
 1. Push this repository to GitHub.
 2. Neon: create a free project and copy its connection string.
 3. Render: New > Blueprint, pick the repository (`render.yaml`). Enter `DATABASE_URL` (the Neon string), your API keys and `DEALROOM_TEAM_EMAILS`.
-4. If Render gave the service a different address than `https://dealroom-api.onrender.com`, put that address in `frontend/vercel.json`.
+4. Put the Render service's address in `frontend/vercel.json`.
 5. Vercel: import the repository with `frontend` as the root directory.
 6. Set `CORS_ORIGINS` on Render to the Vercel address.
 
