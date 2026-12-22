@@ -212,14 +212,18 @@ def execute_run(db: Session, run_id: int, provider: MarketDataProvider | None = 
         spec.validate_rules()
         params = run.params or {}
         if run.kind == "portfolio_test":
-            run.result = jsonable(_portfolio_test(db, spec, params, provider, fetcher))
+            with _PREP_LOCK:
+                run.result = jsonable(_portfolio_test(db, spec, params, provider, fetcher))
+                db.commit()
             run.status, run.progress, run.error = "completed", 1.0, None
             run.finished_at = dt.datetime.now(dt.timezone.utc)
             db.commit()
             return run
-        prep = prepare(db, spec, dt.date.fromisoformat(params["start"]) if params.get("start") else None, None, provider, fetcher, default_years=10 if run.kind == "walkforward" else 5)
-        run.progress = 0.4
-        db.commit()
+        # Runs started together want the same stocks: load and commit them one run at a time, then compute in parallel.
+        with _PREP_LOCK:
+            prep = prepare(db, spec, dt.date.fromisoformat(params["start"]) if params.get("start") else None, None, provider, fetcher, default_years=10 if run.kind == "walkforward" else 5)
+            run.progress = 0.4
+            db.commit()
         kind = run.kind
         if kind == "backtest":
             res = bt.public_result(_bt(prep, spec, params))

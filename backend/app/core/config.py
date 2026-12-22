@@ -7,7 +7,7 @@ backend/.env.example for the documented set of variables.
 
 from functools import lru_cache
 
-from pydantic import Field
+from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -121,6 +121,15 @@ class Settings(BaseSettings):
     alphavantage_api_key: str | None = Field(default=None)
     alphavantage_base_url: str = Field(default="https://www.alphavantage.co/query")
     alphavantage_timeout: int = Field(default=15)
+
+    @field_validator("database_url")
+    @classmethod
+    def _use_psycopg(cls, v: str) -> str:
+        """Hosts hand out postgres:// or postgresql:// URLs; SQLAlchemy needs the psycopg driver named."""
+        for prefix in ("postgres://", "postgresql://"):
+            if v.startswith(prefix):
+                return "postgresql+psycopg://" + v[len(prefix):]
+        return v
 
     @property
     def cors_origin_list(self) -> list[str]:

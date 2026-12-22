@@ -1,0 +1,28 @@
+# Free demo backend on Render. The database is external (Neon); the frontend is on Vercel.
+services:
+  - type: web
+    name: dealroom-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    envVars:
+      - { key: ENVIRONMENT, value: production }
+      - { key: DEBUG, value: "false" }
+      - { key: COOKIE_SECURE, value: "1" }
+      - { key: WEB_CONCURRENCY, value: "1" }
+      - { key: SEED_ON_START, value: "1" }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: LLM_PROVIDER, value: groq }
+      - { key: LLM_MODEL, value: openai/gpt-oss-120b }
+      - { key: SPEECH_PROVIDER, value: groq }
+      - { key: DATABASE_URL, sync: false }
+      - { key: CORS_ORIGINS, sync: false }
+      - { key: DEALROOM_TEAM_EMAILS, sync: false }
+      - { key: GROQ_API_KEY, sync: false }
+      - { key: FINNHUB_API_KEY, sync: false }
+      - { key: FMP_API_KEY, sync: false }
+      - { key: ALPHAVANTAGE_API_KEY, sync: false }
+      - { key: FINCRUX_API_KEY, sync: false }
+      - { key: SEC_USER_AGENT, sync: false }

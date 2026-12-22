@@ -17,12 +17,16 @@ from app.core.exceptions import (
     unhandled_exception_handler,
     validation_exception_handler,
 )
+from app.core.rate_limit import limit_requests
 
 settings = get_settings()
 
 _prod = settings.environment.lower() == "production"
 app = FastAPI(title=settings.app_name, debug=settings.debug and not _prod,
               docs_url=None if _prod else "/docs", redoc_url=None if _prod else "/redoc", openapi_url=None if _prod else "/openapi.json")
+
+if _prod:
+    app.middleware("http")(limit_requests)
 
 app.add_middleware(
     CORSMiddleware,

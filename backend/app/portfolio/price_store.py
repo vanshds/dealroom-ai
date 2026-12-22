@@ -13,6 +13,7 @@ import numpy as np
 import pandas as pd
 from sqlalchemy import func, select
 from sqlalchemy.dialects.postgresql import insert as pg_insert
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.portfolio.market_data import DataGapError, MarketDataProvider, SecurityInfo, get_market_provider
@@ -29,12 +30,15 @@ def utcnow() -> dt.datetime:
 def get_or_create_security(db: Session, info: SecurityInfo) -> PfSecurity:
     security = db.scalars(select(PfSecurity).where(PfSecurity.symbol == info.symbol)).first()
     if security is None:
-        security = PfSecurity(
-            symbol=info.symbol, name=info.name, exchange=info.exchange, currency=info.currency, market=info.market,
-            sector=info.sector, industry=info.industry, quote_type=info.quote_type,
-        )
-        db.add(security)
-        db.flush()
+        try:
+            with db.begin_nested():  # another request can add the same symbol first; keep the rest of this transaction
+                security = PfSecurity(
+                    symbol=info.symbol, name=info.name, exchange=info.exchange, currency=info.currency, market=info.market,
+                    sector=info.sector, industry=info.industry, quote_type=info.quote_type,
+                )
+                db.add(security)
+        except IntegrityError:
+            security = db.scalars(select(PfSecurity).where(PfSecurity.symbol == info.symbol)).one()
     else:  # keep classification fresh without ever clobbering known values with blanks
         security.sector = info.sector or security.sector
         security.industry = info.industry or security.industry

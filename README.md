@@ -265,3 +265,14 @@ docker compose -f docker-compose.prod.yml exec backend python -m app.db.seed   #
 - Back up the `dealroom_prod_db` and `dealroom_documents` volumes.
 - The DealRoom workspace (deals, documents) is shared, so it is limited to `DEALROOM_TEAM_EMAILS`; left empty, nobody gets in. Register those accounts yourself straight after deploying, because emails are not verified. Portfolio AI data is separate per user.
 - The whole site is behind login: Portfolio AI, the Algorithm Lab and the DealRoom workspace all require an account (the API returns 401 otherwise). Anyone can register; if you want invite-only access, restrict `/api/v1/auth/register` at your proxy.
+
+### Free demo hosting (Neon + Render + Vercel)
+
+1. Push this repository to GitHub.
+2. Neon: create a free project and copy its connection string.
+3. Render: New > Blueprint, pick the repository (`render.yaml`). Enter `DATABASE_URL` (the Neon string), your API keys and `DEALROOM_TEAM_EMAILS`.
+4. If Render gave the service a different address than `https://dealroom-api.onrender.com`, put that address in `frontend/vercel.json`.
+5. Vercel: import the repository with `frontend` as the root directory.
+6. Set `CORS_ORIGINS` on Render to the Vercel address.
+
+Limits: the backend sleeps after 15 idle minutes, uploaded documents are lost when it restarts, and the rate limit is only a basic brake.

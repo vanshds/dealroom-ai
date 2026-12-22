@@ -75,7 +75,7 @@ def index_constituents(kind: str) -> list[str]:
             col = t[0].index("Symbol")
             return [row[col].replace(".", "-") for row in t[1:] if len(row) > col and row[col]]
         if kind == "nasdaq100":
-            t = _wiki_table("https://en.wikipedia.org/wiki/Nasdaq-100", "Ticker")
+            t = _wiki_table("https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies", "Ticker")
             col = t[0].index("Ticker")
             return [row[col] for row in t[1:] if len(row) > col and re.fullmatch(r"[A-Z.\-]{1,6}", row[col])]
         if kind == "nifty50":
